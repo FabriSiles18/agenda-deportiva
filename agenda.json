@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "hora": "14:30",
+    "pais": "IT",
+    "deporte": "Fútbol",
+    "evento": "Lazio at Frosinone",
+    "canales": [
+      "ESPN",
+      "Disney+"
+    ]
+  },
+  {
+    "hora": "16:30",
+    "pais": "DE",
+    "deporte": "Fútbol",
+    "evento": "Werder Bremen at Bayern Munich",
+    "canales": [
+      "ESPN",
+      "Disney+"
+    ]
+  },
+  {
+    "hora": "16:45",
+    "pais": "IT",
+    "deporte": "Fútbol",
+    "evento": "Internazionale at Lecce",
+    "canales": [
+      "ESPN",
+      "Disney+"
+    ]
+  }
+]
