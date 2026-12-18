@@ -1,0 +1,17 @@
+{
+  "name": "Agenda Deportiva",
+  "short_name": "Agenda",
+  "description": "Cartelera diaria de partidos y canales",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07130d",
+  "theme_color": "#07130d",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ]
+}
