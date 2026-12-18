@@ -1,198 +1,120 @@
 import json
+import os
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-DEPORTES_EXCLUIDOS = [
-    "cricket",
-    "rugby",
-    "darts",
-    "snooker",
-    "golf",
-    "ice hockey",
-    "american football",
-    "baseball",
-    "motorsport",
+API_KEY = os.environ.get("APIFOOTBALL_KEY", "").strip()
+
+# Palabras para ocultar ligas o partidos que no quieras ver
+PALABRAS_EXCLUIDAS = [
+    "u19", "u20", "u21", "u23", "sub-20", "women", "femenino",
+    "reserve", "youth", "amateur", "friendly"
 ]
 
-PALABRAS_EXCLUIDAS = [
-    "u19",
-    "u20",
-    "u21",
-    "sub-20",
-    "friendly",
-    "reserve",
-    "women",
-    "youth",
-]
+# Si querés priorizar/filtrar solo ciertos países o ligas, podés dejar esta lista vacía []
+# para que entre todo, o agregar nombres en minúscula (ej: "argentina", "spain", "england", "italy", "brazil")
+SOLO_PAISES = []
 
 REGLAS_CANALES = {
-    "primera división": ["TNT Sports", "ESPN Premium"],
-    "argentina": ["TNT Sports", "ESPN Premium"],
+    "liga profesional": ["TNT Sports", "ESPN Premium"],
+    "primera nacional": ["TyC Sports", "TyC Sports Play"],
     "copa argentina": ["TyC Sports"],
-    "champions league": ["ESPN", "Fox Sports", "Disney+"],
-    "europa league": ["ESPN", "Disney+"],
     "libertadores": ["Fox Sports", "Telefe", "Disney+"],
     "sudamericana": ["ESPN", "DSports", "Disney+"],
+    "champions league": ["ESPN", "Fox Sports", "Disney+"],
+    "europa league": ["ESPN", "Disney+"],
     "premier league": ["ESPN", "Disney+"],
     "la liga": ["DSports", "ESPN", "Disney+"],
     "serie a": ["ESPN", "Disney+"],
     "bundesliga": ["ESPN", "Disney+"],
     "ligue 1": ["ESPN", "Disney+"],
-    "nba": ["ESPN 2", "Disney+", "NBA League Pass"],
 }
 
-CANALES_POR_DEPORTE = {
-    "Soccer": ["ESPN", "Disney+"],
-    "Basketball": ["ESPN 2", "Disney+"],
-    "Tennis": ["ESPN 2", "Disney+"],
+MAPA_PAIS = {
+    "Argentina": "AR",
+    "Spain": "ES",
+    "England": "GB",
+    "Italy": "IT",
+    "Germany": "DE",
+    "France": "FR",
+    "Brazil": "BR",
+    "USA": "US",
+    "World": "INT",
 }
 
-TRADUCCION_DEPORTE = {
-    "Soccer": "Fútbol",
-    "Basketball": "Básquet",
-    "Tennis": "Tenis",
-    "Volleyball": "Vóley",
-    "Handball": "Handball",
-}
 
-FUENTES_ESPN = [
-    ("soccer", "arg.1", "Soccer", "AR"),
-    ("soccer", "conmebol.libertadores", "Soccer", "INT"),
-    ("soccer", "conmebol.sudamericana", "Soccer", "INT"),
-    ("soccer", "uefa.champions", "Soccer", "INT"),
-    ("soccer", "uefa.europa", "Soccer", "INT"),
-    ("soccer", "eng.1", "Soccer", "GB"),
-    ("soccer", "esp.1", "Soccer", "ES"),
-    ("soccer", "ita.1", "Soccer", "IT"),
-    ("soccer", "ger.1", "Soccer", "DE"),
-    ("soccer", "fra.1", "Soccer", "FR"),
-    ("basketball", "nba", "Basketball", "US"),
-]
-
-
-def obtener_pais(liga, pais_default="INT"):
-    liga_l = (liga or "").lower()
-    if "argentin" in liga_l or "liga profesional" in liga_l:
-        return "AR"
-    if "english" in liga_l or "premier" in liga_l:
-        return "GB"
-    if "spanish" in liga_l or "la liga" in liga_l:
-        return "ES"
-    if "italian" in liga_l or "serie a" in liga_l:
-        return "IT"
-    if "german" in liga_l or "bundesliga" in liga_l:
-        return "DE"
-    if "french" in liga_l or "ligue 1" in liga_l:
-        return "FR"
-    if "brazil" in liga_l or "brasileir" in liga_l:
-        return "BR"
-    if "nba" in liga_l or "mlb" in liga_l or "nfl" in liga_l:
-        return "US"
-    return pais_default
-
-
-def esta_excluido(deporte, liga, titulo):
-    texto = f"{deporte} {liga} {titulo}".lower()
-    if any(d in deporte.lower() for d in DEPORTES_EXCLUIDOS):
-        return True
-    return any(p in texto for p in PALABRAS_EXCLUIDAS)
-
-
-def obtener_canales(liga, deporte):
+def obtener_canales(liga):
     liga_l = (liga or "").lower()
     for clave, canales in REGLAS_CANALES.items():
         if clave in liga_l:
             return canales
-    return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
+    return ["ESPN", "Disney+"]
 
 
-def fetch_json(url):
+def main():
+    if not API_KEY:
+        raise ValueError("Falta la variable de entorno APIFOOTBALL_KEY en GitHub Secrets.")
+
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+
+    url = f"https://v3.football.api-sports.io/fixtures?date={hoy}&timezone=America/Argentina/Buenos_Aires"
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-            "Accept": "application/json, text/plain, */*",
+            "x-apisports-key": API_KEY,
+            "Accept": "application/json",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
 
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
 
-def cargar_agenda_previa():
-    try:
-        with open("agenda.json", "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, list) else []
-    except Exception:
-        return []
+    partidos = data.get("response") or []
+    print(f"API-Football devolvió {len(partidos)} partidos en total para {hoy}.")
 
+    agenda = []
+    for p in partidos:
+        liga_info = p.get("league") or {}
+        liga_nombre = liga_info.get("name") or ""
+        pais_nombre = liga_info.get("country") or "World"
 
-def obtener_espn_scoreboard(deporte_path, liga_path, deporte_nombre, pais_fb, hoy_ar):
-    url = f"https://site.api.espn.com/apis/site/v2/sports/{deporte_path}/{liga_path}/scoreboard"
-    data = fetch_json(url)
-    liga = ((data.get("leagues") or [{}])[0]).get("name") or liga_path
-    tz_ar = timezone(timedelta(hours=-3))
-    eventos = []
-
-    for ev in data.get("events") or []:
-        titulo = (ev.get("name") or ev.get("shortName") or "").strip()
-        if not titulo or esta_excluido(deporte_nombre, liga, titulo):
+        if SOLO_PAISES and pais_nombre.lower() not in SOLO_PAISES:
             continue
 
-        fecha_iso = ev.get("date") or ""
+        equipos = p.get("teams") or {}
+        local = (equipos.get("home") or {}).get("name") or ""
+        visitante = (equipos.get("away") or {}).get("name") or ""
+        if not local or not visitante:
+            continue
+
+        texto = f"{pais_nombre} {liga_nombre} {local} {visitante}".lower()
+        if any(w in texto for w in PALABRAS_EXCLUIDAS):
+            continue
+
+        fecha_iso = (p.get("fixture") or {}).get("date") or ""
         hora_ar = "00:00"
-        fecha_ar = hoy_ar
         if fecha_iso:
             try:
-                dt_ar = datetime.fromisoformat(fecha_iso.replace("Z", "+00:00")).astimezone(tz_ar)
-                fecha_ar = dt_ar.strftime("%Y-%m-%d")
+                dt_ar = datetime.fromisoformat(fecha_iso).astimezone(tz_ar)
                 hora_ar = dt_ar.strftime("%H:%M")
             except Exception:
                 pass
 
-        if fecha_ar != hoy_ar:
-            continue
-
-        eventos.append({
+        agenda.append({
             "hora": hora_ar,
-            "pais": obtener_pais(liga, pais_fb),
-            "deporte": TRADUCCION_DEPORTE.get(deporte_nombre, deporte_nombre),
-            "evento": titulo,
-            "canales": obtener_canales(liga, deporte_nombre),
+            "pais": MAPA_PAIS.get(pais_nombre, "INT"),
+            "deporte": "Fútbol",
+            "evento": f"{local} vs {visitante}",
+            "canales": obtener_canales(liga_nombre),
         })
-    return eventos
-
-
-def main():
-    tz_ar = timezone(timedelta(hours=-3))
-    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
-    agenda = []
-    vistos = set()
-    fuentes_ok = 0
-
-    for dep_p, lig_p, dep_n, pais_fb in FUENTES_ESPN:
-        try:
-            items = obtener_espn_scoreboard(dep_p, lig_p, dep_n, pais_fb, hoy)
-            fuentes_ok += 1
-            for it in items:
-                clave = (it["hora"], it["evento"])
-                if clave not in vistos:
-                    vistos.add(clave)
-                    agenda.append(it)
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
-            print(f"Aviso ESPN {lig_p}: {e}")
-
-    if fuentes_ok == 0:
-        previa = cargar_agenda_previa()
-        print(f"Ninguna fuente respondió. Conservando {len(previa)} eventos previos.")
-        return
 
     agenda.sort(key=lambda x: x["hora"])
     with open("agenda.json", "w", encoding="utf-8") as f:
         json.dump(agenda, f, ensure_ascii=False, indent=2)
 
-    print(f"Guardados {len(agenda)} eventos en agenda.json para {hoy}.")
+    print(f"Guardados {len(agenda)} eventos filtrados en agenda.json.")
 
 
 if __name__ == "__main__":
