@@ -3,7 +3,7 @@
     "hora": "09:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "ABC vs Retrô",
+    "evento": "Friendlies Clubs: ABC vs Retrô",
     "canales": [
       "ESPN",
       "Disney+"
@@ -13,7 +13,7 @@
     "hora": "10:00",
     "pais": "GB",
     "deporte": "Fútbol",
-    "evento": "Sunderland U18 vs Derby County U18",
+    "evento": "U18 Premier League - North: Sunderland U18 vs Derby County U18",
     "canales": [
       "ESPN",
       "Disney+"
@@ -23,7 +23,7 @@
     "hora": "13:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "Pyramids FC vs Al Hilal Omdurman",
+    "evento": "CAF Champions League: Pyramids FC vs Al Hilal Omdurman",
     "canales": [
       "ESPN",
       "Fox Sports",
@@ -34,7 +34,7 @@
     "hora": "13:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "Al Ain vs Al Sadd",
+    "evento": "UAE-Qatar - Super Cup: Al Ain vs Al Sadd",
     "canales": [
       "ESPN",
       "Disney+"
@@ -44,7 +44,7 @@
     "hora": "13:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "Guingamp vs Caen",
+    "evento": "Friendlies Clubs: Guingamp vs Caen",
     "canales": [
       "ESPN",
       "Disney+"
@@ -54,7 +54,7 @@
     "hora": "14:00",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Nice vs Toulouse",
+    "evento": "Coupe de France: Nice vs Toulouse",
     "canales": [
       "ESPN",
       "Disney+"
@@ -64,7 +64,7 @@
     "hora": "14:00",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Nimes vs Cannes",
+    "evento": "Coupe de France: Nimes vs Cannes",
     "canales": [
       "ESPN",
       "Disney+"
@@ -74,7 +74,7 @@
     "hora": "14:00",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Reims vs Rouen",
+    "evento": "Coupe de France: Reims vs Rouen",
     "canales": [
       "ESPN",
       "Disney+"
@@ -84,7 +84,7 @@
     "hora": "14:30",
     "pais": "IT",
     "deporte": "Fútbol",
-    "evento": "Frosinone vs Lazio",
+    "evento": "Serie A: Frosinone vs Lazio",
     "canales": [
       "ESPN",
       "Disney+"
@@ -94,7 +94,7 @@
     "hora": "14:30",
     "pais": "DE",
     "deporte": "Fútbol",
-    "evento": "Energie Cottbus vs Holstein Kiel",
+    "evento": "2. Bundesliga: Energie Cottbus vs Holstein Kiel",
     "canales": [
       "ESPN",
       "Disney+"
@@ -104,7 +104,7 @@
     "hora": "14:30",
     "pais": "DE",
     "deporte": "Fútbol",
-    "evento": "1. FC Nürnberg vs VfL Osnabrück",
+    "evento": "2. Bundesliga: 1. FC Nürnberg vs VfL Osnabrück",
     "canales": [
       "ESPN",
       "Disney+"
@@ -114,7 +114,7 @@
     "hora": "14:30",
     "pais": "DE",
     "deporte": "Fútbol",
-    "evento": "Eintracht Frankfurt W vs SC Freiburg W",
+    "evento": "Frauen Bundesliga: Eintracht Frankfurt W vs SC Freiburg W",
     "canales": [
       "ESPN",
       "Disney+"
@@ -124,7 +124,7 @@
     "hora": "15:00",
     "pais": "ES",
     "deporte": "Fútbol",
-    "evento": "Atlético Madrid II vs Algeciras",
+    "evento": "Primera División RFEF - Group 2: Atlético Madrid II vs Algeciras",
     "canales": [
       "ESPN",
       "Disney+"
@@ -134,7 +134,7 @@
     "hora": "15:00",
     "pais": "DE",
     "deporte": "Fútbol",
-    "evento": "FC Viktoria Köln vs Waldhof Mannheim",
+    "evento": "3. Liga: FC Viktoria Köln vs Waldhof Mannheim",
     "canales": [
       "ESPN",
       "Disney+"
@@ -144,7 +144,7 @@
     "hora": "15:30",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "Caxias vs Camboriú",
+    "evento": "Friendlies Clubs: Caxias vs Camboriú",
     "canales": [
       "ESPN",
       "Disney+"
@@ -154,7 +154,7 @@
     "hora": "16:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "ES Tunis vs Petro de Luanda",
+    "evento": "CAF Champions League: ES Tunis vs Petro de Luanda",
     "canales": [
       "ESPN",
       "Fox Sports",
@@ -165,7 +165,7 @@
     "hora": "16:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "CR Belouizdad vs Maniema Union",
+    "evento": "CAF Confederation Cup: CR Belouizdad vs Maniema Union",
     "canales": [
       "ESPN",
       "Disney+"
@@ -175,7 +175,7 @@
     "hora": "16:30",
     "pais": "ES",
     "deporte": "Fútbol",
-    "evento": "UD Logroñés vs Real Unión",
+    "evento": "Primera División RFEF - Group 1: UD Logroñés vs Real Unión",
     "canales": [
       "ESPN",
       "Disney+"
@@ -185,7 +185,7 @@
     "hora": "16:30",
     "pais": "DE",
     "deporte": "Fútbol",
-    "evento": "Bayern München vs Werder Bremen",
+    "evento": "Bundesliga: Bayern München vs Werder Bremen",
     "canales": [
       "ESPN",
       "Disney+"
@@ -195,7 +195,7 @@
     "hora": "16:30",
     "pais": "IT",
     "deporte": "Fútbol",
-    "evento": "Hellas Verona vs Cremonese",
+    "evento": "Serie B: Hellas Verona vs Cremonese",
     "canales": [
       "ESPN",
       "Disney+"
@@ -205,7 +205,7 @@
     "hora": "16:45",
     "pais": "IT",
     "deporte": "Fútbol",
-    "evento": "Lecce vs Inter",
+    "evento": "Serie A: Lecce vs Inter",
     "canales": [
       "ESPN",
       "Disney+"
@@ -215,7 +215,7 @@
     "hora": "16:45",
     "pais": "GB",
     "deporte": "Fútbol",
-    "evento": "Cambridge United vs Stevenage",
+    "evento": "League One: Cambridge United vs Stevenage",
     "canales": [
       "ESPN",
       "Disney+"
@@ -225,7 +225,7 @@
     "hora": "16:45",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Bayonne vs Angers",
+    "evento": "Coupe de France: Bayonne vs Angers",
     "canales": [
       "ESPN",
       "Disney+"
@@ -235,7 +235,7 @@
     "hora": "16:45",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Clermont Foot vs RED Star FC 93",
+    "evento": "Coupe de France: Clermont Foot vs RED Star FC 93",
     "canales": [
       "ESPN",
       "Disney+"
@@ -245,7 +245,7 @@
     "hora": "16:45",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Oberlauterbach vs Strasbourg",
+    "evento": "Coupe de France: Oberlauterbach vs Strasbourg",
     "canales": [
       "ESPN",
       "Disney+"
@@ -255,7 +255,7 @@
     "hora": "16:45",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Stade Bordelais vs Lorient",
+    "evento": "Coupe de France: Stade Bordelais vs Lorient",
     "canales": [
       "ESPN",
       "Disney+"
@@ -265,7 +265,7 @@
     "hora": "16:45",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Versailles vs Nantes",
+    "evento": "Coupe de France: Versailles vs Nantes",
     "canales": [
       "ESPN",
       "Disney+"
@@ -275,7 +275,7 @@
     "hora": "17:00",
     "pais": "GB",
     "deporte": "Fútbol",
-    "evento": "West Brom vs Sheffield Utd",
+    "evento": "Championship: West Brom vs Sheffield Utd",
     "canales": [
       "ESPN",
       "Disney+"
@@ -285,7 +285,7 @@
     "hora": "17:00",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Marseille W vs Montpellier W",
+    "evento": "Feminine Division 1: Marseille W vs Montpellier W",
     "canales": [
       "ESPN",
       "Disney+"
@@ -295,7 +295,7 @@
     "hora": "17:00",
     "pais": "FR",
     "deporte": "Fútbol",
-    "evento": "Pontarlier vs Saint Etienne",
+    "evento": "Coupe de France: Pontarlier vs Saint Etienne",
     "canales": [
       "ESPN",
       "Disney+"
@@ -305,7 +305,7 @@
     "hora": "17:15",
     "pais": "ES",
     "deporte": "Fútbol",
-    "evento": "Ibiza vs Real Murcia",
+    "evento": "Primera División RFEF - Group 2: Ibiza vs Real Murcia",
     "canales": [
       "ESPN",
       "Disney+"
@@ -315,7 +315,7 @@
     "hora": "18:00",
     "pais": "INT",
     "deporte": "Fútbol",
-    "evento": "Club Queretaro vs Puebla",
+    "evento": "Friendlies Clubs: Club Queretaro vs Puebla",
     "canales": [
       "ESPN",
       "Disney+"
@@ -325,7 +325,7 @@
     "hora": "23:00",
     "pais": "US",
     "deporte": "Fútbol",
-    "evento": "Vancouver Whitecaps vs New England Revolution",
+    "evento": "Major League Soccer: Vancouver Whitecaps vs New England Revolution",
     "canales": [
       "ESPN",
       "Disney+"
