@@ -1,0 +1,31 @@
+name: Actualizar Agenda Deportiva
+
+on:
+  schedule:
+    - cron: '0 10 * * *' # 07:00 AM hora Argentina (UTC-3)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Descargar agenda del día
+        run: python actualizar.py
+
+      - name: Publicar cambios en agenda.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add agenda.json
+          git commit -m "Agenda del día actualizada" || echo "Sin cambios"
+          git push
