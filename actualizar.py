@@ -9,12 +9,14 @@ API_KEY = os.environ.get("APIFOOTBALL_KEY", "").strip()
 # Palabras para ocultar ligas o partidos que no quieras ver
 PALABRAS_EXCLUIDAS = [
     "u19", "u20", "u21", "u23", "sub-20", "women", "femenino",
-    "reserve", "youth", "amateur", "friendly"
+    "reserve", "youth", "amateur", "friendly",
+    "league two", "national league", "serie c", "serie d",
+    "tercera", "regional", "oberliga", "non league"
 ]
 
 # Si querés priorizar/filtrar solo ciertos países o ligas, podés dejar esta lista vacía []
 # para que entre todo, o agregar nombres en minúscula (ej: "argentina", "spain", "england", "italy", "brazil")
-SOLO_PAISES = ["argentina", "spain", "england", "italy", "germany", "france", "brazil", "world"]
+SOLO_PAISES = ["argentina", "spain", "england", "italy", "germany", "france", "brazil", "world", "usa"]
 
 REGLAS_CANALES = {
     "liga profesional": ["TNT Sports", "ESPN Premium"],
