@@ -108,7 +108,7 @@ def main():
             "hora": hora_ar,
             "pais": MAPA_PAIS.get(pais_nombre, "INT"),
             "deporte": "Fútbol",
-            "evento": f"{local} vs {visitante}",
+            "evento": f"{liga_nombre}: {local} vs {visitante}",
             "canales": obtener_canales(liga_nombre),
         })
 
