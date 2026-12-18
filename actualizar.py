@@ -14,7 +14,7 @@ PALABRAS_EXCLUIDAS = [
 
 # Si querés priorizar/filtrar solo ciertos países o ligas, podés dejar esta lista vacía []
 # para que entre todo, o agregar nombres en minúscula (ej: "argentina", "spain", "england", "italy", "brazil")
-SOLO_PAISES = []
+SOLO_PAISES = ["argentina", "spain", "england", "italy", "germany", "france", "brazil", "world"]
 
 REGLAS_CANALES = {
     "liga profesional": ["TNT Sports", "ESPN Premium"],
