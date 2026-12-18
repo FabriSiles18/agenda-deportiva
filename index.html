@@ -1,3 +1,1915 @@
+
+Gemini
+Nueva conversación
+Biblioteca
+Imágenes
+Programado
+Estudiantes
+
+Más
+Nuevo cuaderno
+Crear agenda deportiva
+Optimización de PDF McDonald's
+Cambiar mosquitero fácilmente
+Soporte de micrófono firme
+Instalación de Uber
+Compilación de Mandy
+Utilidad de gpu-unlock
+Extender auriculares KZ
+Control para Samsung HW-J250
+Ventiladores TBCin: 10W vs 15W
+Receta Pan Dulce
+Pasta térmica en GPU
+Zapatillas de YSY A
+Edición Flyer Rifa
+Usar imágenes de ChatGPT
+Gemini y ChatGPT
+Edición de imagen
+Diseño de flyer
+Rediseño de Rifa
+Rediseño de rifa
+Creación de juego sorpresa QR
+Conversor De Coordenadas Para Juego
+Carta de amor y aventura
+Analizando repositorio falso de GTA VI
+Instalación de cooler en radiador
+Solución para error SrtTrail.txt de Windows
+Actualización de lista de precios
+Solicitud de mejora de imagen
+Búsqueda de Keycaps Similares
+Límites de almacenamiento en iCloud
+Instalación de Mini Switch Inteligente
+Guía para instalar TMNT Arcade Port
+División de Gastos de Comida
+Gorra de Duki
+Invitación romántica al cine
+Solución para instalar HIP7
+Soporte Ultrawide para God of War Ascension PC
+Guía y dudas sobre OptiScaler
+Resumen y beneficios de iCopy
+Actualización de GPU a NVIDIA
+Solución a error de NX2Apple
+Conversación con Gemini
+Hola. Hace poco descubrí una página de partidos para ver cómo pelota libre, futbol para todos y así. Pero se me ocurrió de saber si era posible crear una página donde solo se vea una agenda deportiva, para saber que partido se está jugando y en qué canales. Te paso un ejemplo de cómo es para tener una referencia:
+
+
+
+https://alangulotv.me/
+
+Sí, es totalmente posible, y de hecho es una idea buenísima y mucho más limpia. Al ver Al Angulo TV, la estructura es super clara: una lista ordenada por hora y competición, donde cada partido muestra los equipos y en qué canal o plataforma se transmite (ESPN, Disney+, TNT Sports, etc.).   
+alangulotv.me
+
+La gran diferencia a tu favor es que no tenés que alojar videos ni lidiar con problemas legales o publicidades molestas, porque solo mostrarías la información de la cartelera ("¿qué se juega hoy y dónde verlo?").   
+alangulotvhd.com
+
+Como ya tenés experiencia armando webs estáticas y subiéndolas a GitHub Pages, podés hacerla gratis y con muy buena pinta. El único desafío real en este tipo de proyectos es de dónde sacar los datos de forma automática para no tener que cargar los partidos a mano todos los días.   
+360Player
+
+1. ¿Cómo se alimenta la agenda? (El punto clave)
+Tenés dos caminos principales:
+
+Usar una API de deportes (lo más profesional): Servicios como API-Football, TheSportsDB o Football-Data.org te devuelven en formato JSON los partidos del día, horarios y resultados. El problema es que casi ninguna API gratuita trae el dato exacto de "en qué canal de Argentina se transmite". Para eso, o bien pagás un plan específico o armás una tabla de reglas fijas (por ejemplo: si es Champions, mostrar Disney+ / ESPN; si es Liga Profesional, TNT Sports / ESPN Premium).
+
+Web scraping / Script automático: Si querés el dato exacto de los canales día a día (como hace la grilla de Promiedos o sitios de programación deportiva), podés armar un script pequeño en Python o Node.js que corra todos los días automáticamente usando GitHub Actions. El script lee la agenda de una fuente pública, arma un archivo agenda.json y lo actualiza solo en tu repositorio de GitHub. Así tu página en GitHub Pages siempre está al día sin que toques nada.   
+360Player
+
+2. Arquitectura ideal (simple y gratis)
+Frontend (HTML / CSS / JS): Una interfaz mobile-first estilo tarjetas o acordeón (muy parecida a la de Al Angulo TV): hora local de Argentina, logo de la liga, cruce de equipos, y desplegable con los canales (ej: ESPN 2, Disney+, TyC Sports). Podés sumarle un buscador y filtros por liga o canal.   
+alangulotv.me
+
+Automatización: GitHub Actions ejecutándose una vez por la mañana para refrescar la agenda del día.
+
+Hosting: GitHub Pages (o Cloudflare Pages / Vercel), costo cero.
+
+Si querés, arrancamos ahora mismo con un prototipo funcional en HTML/CSS/JS con datos de ejemplo (fútbol argentino, Champions, Premier, NBA) y filtros por canal/liga para que veas cómo quedaría el diseño, y después vemos cómo automatizarle los datos. ¿Te parece?
+
+Podrías ayudarme con una vista previa? Primero me gustaría que muestre que partidos se están jugando, porque es para la TV y el celu de mi abuelo y necesito que sea fácil de leer
+
+I will now build a high-contrast, extra-legible sports schedule web app in Spanish (Argentina) specifically designed for easy reading on both a Smart TV and a mobile phone, putting the currently live matches front and center with clear channel badges.
+
+Agenda Deportiva - Versión Final (TV y Celular)
+18 dic, 9:20
+I created Agenda Deportiva, a clean, high-contrast preview designed specifically for easy reading on both a Smart TV and a mobile phone.
+
+Key highlights:
+"AHORA EN VIVO" front and center: Live matches appear right at the top with a pulsing red indicator, bold team names, score, and color-coded channel badges (ESPN Premium, ESPN, TNT Sports, TyC Sports, Disney+, TV Pública).
+
+Accessible typography & controls: Large, crisp text with A- / A+ buttons in the header so your grandfather can enlarge everything up to 145%, plus clear focus outlines for navigating with a TV remote.
+
+Quick filters: Large buttons for Todos, Solo EN VIVO, Fútbol, and Básquet / Otros.
+
+Clean & distraction-free: No video players, ads, or popups—just the match schedule and where to watch.
+
+You can hit Preview to test how it looks right now. Whenever you're ready, we can connect this design to an automatic daily data source (via JSON + GitHub Actions).
+
+Me parece que tiene mucha información innecesaria. Estaría bueno que aparezca el logo del país, como sale en la muestra y que solo diga quienes están jugando, el deporte. Que el canal donde lo transmitan, aparezca haciéndole click, pero que esté todo en una lista ordenada
+
+I will now redesign the agenda-deportiva.html file into an ultra-clean, minimalist vertical list inspired by alangulotv.me. Every row will display only the time, country flag, sport name, matchup, and a chevron, expanding on click (or TV remote Enter/OK) to reveal the color-coded broadcast channels.
+
+Agenda Deportiva - Versión Final (TV y Celular)
+18 dic, 9:20
+I redesigned Agenda Deportiva to be much cleaner and easier to read:
+
+Minimal header: Only the title and the A- / A+ text-size controls.
+
+Single vertical list: Each row shows only the time, country flag (SVG), sport, matchup, and a chevron.
+
+Click-to-reveal channels: Clicking a row (or pressing OK/Enter on a TV remote) smoothly opens the broadcast channels underneath with high-contrast badges.
+
+No clutter: Removed live banners, scores, filters, date pickers, and extra labels.
+
+Click Preview to test how it looks and feels!
+
+Está perfecto. Ahora, como podría adaptarlo para que aparezcan los eventos deportivos que hay durante el día?
+
+Para que tu página en GitHub Pages se actualice sola todos los días con los eventos reales sin que tengas que cargar nada a mano, lo más práctico es separarla en dos partes muy simples: un archivo agenda.json con los partidos del día y un script automático en GitHub Actions que lo actualice todas las mañanas.
+
+1. El formato del archivo agenda.json
+Tu index.html solo tiene que hacer un fetch('agenda.json') al abrirse y dibujar cada fila con este formato:
+
+JSON
+Con esto ya te asegurás de que el código de la web no se toque nunca más: siempre lee lo que haya en ese archivo.
+
+2. ¿De dónde sacar los partidos automáticamente?
+Tenés 3 opciones, de la más fácil a la más exacta:
+
+Opción A: API gratuita + reglas fijas de canales (la más estable)
+Usás una API gratuita como TheSportsDB o API-Football (tienen plan free que te alcanza y sobra para 1 actualización diaria). Como esas APIs no suelen traer el canal exacto de Argentina, en tu script le ponés un diccionario simple de reglas:
+
+Liga Profesional Argentina → ["TNT Sports", "ESPN Premium"]
+
+Copa Argentina / Primera Nacional → ["TyC Sports"]
+
+Champions League / Libertadores → ["ESPN", "Disney+"]
+
+NBA → ["ESPN 2", "Disney+"]
+
+Ventaja: No se rompe nunca si otra página cambia el diseño.
+
+Opción B: Script en Python (scraping) con GitHub Actions (la más exacta)
+Un archivo actualizar.py entra una vez por la mañana a una grilla pública de programación deportiva de Argentina (por ejemplo, sitios de guía de TV deportiva o agendas públicas), extrae hora, equipos, deporte y canal exacto, y guarda el agenda.json en tu repositorio.
+
+Ventaja: Tenés el canal real y actualizado de cada partido del día.
+
+Opción C: Carga rápida desde tu celu (por si querés controlar qué aparece)
+Como ya usaste Firebase Realtime Database en tu otra app, también podrías conectar esta agenda a un nodo en Firebase si alguna vez querés agregar o corregir un partido puntual desde el celular sin tocar GitHub.
+
+3. Automatización gratis con GitHub Actions
+Creás el archivo .github/workflows/agenda.yml en tu repositorio para que corra solo todos los días a las 07:00 AM de Argentina (10:00 UTC):
+
+YAML
+Cada vez que tu abuelo abra el link en la TV o el celular, va a ver directamente la lista limpia del día ya cargada.
+
+¿Preferís que te arme el index.html listo para leer desde agenda.json + el script actualizar.py usando una API gratuita (Opción A), o preferís que lo armemos con una fuente específica de Argentina?
+
+Sii. Me gustaría que generes una versión de prueba con la opción 1 para ver cómo queda y que si podes adaptar colores verdes a la página en lugar de azules
+
+¡De una! Acá tenés el prototipo completo en verde (con estilo oscuro, alto contraste y fácil de leer tanto en la tele como en el celu) y ya preparado para leer los datos de forma dinámica desde un archivo agenda.json generado con la Opción A (API gratuita + reglas fijas de canales de Argentina).
+
+Primero te genero la vista previa interactiva en verde usando agenda-deportiva.html, y abajo te dejo el script actualizar.py listo para usar en tu repositorio de GitHub.I will now update agenda-deportiva.html to apply a crisp, high-contrast green color theme (deep forest green background, emerald/lime green accents for times, focus outlines, and controls) and add the fetch('agenda.json') loader with a smooth fallback to the built-in sample schedule.
+
+Agenda Deportiva - Versión Final (TV y Celular)
+18 dic, 9:20
+I updated Agenda Deportiva with the new dark forest-green palette (#07130d background, #0d2117 rows, #1b3d2b borders, and bright emerald/lime #4ade80 / #22c55e accents) and connected it to fetch('agenda.json') with a smooth fallback to the built-in sample matches so it works both in preview and once you upload it with your automated agenda.json feed.
+
+Hit Preview to check out the green theme!
+
+Desde el celu no puedo ver bien los nombres de algunos eventos. Aparecen con puntos suspensivos
+
+¡Bien ahí avisando! Eso pasa porque en el código anterior el nombre del evento tenía un recorte de una sola línea (text-overflow: ellipsis / white-space: nowrap), entonces en pantallas angostas como la del celu los nombres largos se cortaban con ....   
+GEM_PHOTO_8BF24A25-FC5E-41CA-B2E6-28A11A3EE221_L0_001_recent_photo_9D554269-D8C2-4B87-AB5B-25A83C7F6E3B.jpg
+
+Ya lo actualicé para que los nombres bajen de línea automáticamente y se lean completos tanto en el celular como en la tele, además de achicar un poquito los espacios laterales en móvil para aprovechar mejor el ancho.
+
+I will update agenda-deportiva.html to remove the text truncation (truncate) from the event titles so that long team names always wrap cleanly onto two lines on mobile screens, and tighten horizontal padding and gaps on small viewports to give the text maximum breathing room.
+
+Agenda Deportiva - Versión Final (TV y Celular)
+18 dic, 9:20
+I removed the truncate class from the matchup title in agenda-deportiva.html, added .event-title rules so long names wrap cleanly with line-height: 1.25 instead of showing ..., and slightly tightened horizontal padding, gap, and time width on screens <= 600px while keeping the exact same dark forest-green theme and layout. Hit Preview to check how it looks on mobile!
+
+Me parece que los eventos que muestra no son los que se van a jugar en vivo, puede ser?
+
+Sí, exactamente. Los partidos que ves ahora en la vista previa (Boca vs. Racing, etc.) son datos de ejemplo (ficticios) que quedaron cargados dentro del HTML para que puedas probar el diseño, los colores verdes y cómo se ve en la tele y el celular.
+
+Todavía no está conectado a ningún archivo agenda.json real ni a una API en vivo, porque la vista previa funciona de forma aislada y no tiene un servidor ni GitHub Actions corriendo por detrás para traer los partidos de hoy.
+
+Cómo pasar de datos de ejemplo a partidos reales:
+Subís el agenda-deportiva.html (renombrado a index.html) a un repositorio en GitHub Pages.
+
+Agregás el script actualizar.py en ese mismo repositorio para que consulte una API deportiva real (como TheSportsDB o API-Football) y genere el archivo agenda.json con los partidos del día.
+
+Configurás el archivo .github/workflows/agenda.yml en GitHub Actions para que ese script corra solo todas las mañanas y actualice la lista automáticamente.
+
+Una vez que agenda.json exista en la misma carpeta que tu index.html, la página deja de mostrar los partidos de prueba y pasa a mostrar los reales.
+
+Si querés, te escribo ahora mismo el archivo actualizar.py listo para copiar y pegar en tu repo de GitHub.
+
+Ahhh si perfecto. También podrías añadirle como algún filtro para poder quitar y que no aparezcan los eventos que no quiero?
+
+¡De una! Acá tenés el script actualizar.py listo para copiar y pegar en tu repositorio de GitHub, ya con un filtro integrado para que puedas ocultar fácilmente los deportes, ligas o palabras clave que no quieras ver en la agenda de tu abuelo.
+
+El script usa TheSportsDB (gratuita, no requiere tarjeta ni registro complejo) y traduce los horarios a la hora de Argentina (UTC-3).
+
+actualizar.py
+Python
+import json
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+# ==========================================
+# 1. FILTROS: QUÉ NO QUERÉS QUE APAREZCA
+# ==========================================
+# Si el nombre del deporte, la liga o el partido contiene alguna de estas palabras, se oculta.
+DEPORTES_EXCLUIDOS = [
+    # "Basketball",
+    # "Tennis",
+    "Cricket",
+    "Rugby",
+    "Darts",
+    "Snooker",
+    "Golf",
+    "Ice Hockey",
+    "American Football",
+    "Baseball",
+    "Motorsport",
+]
+
+PALABRAS_EXCLUIDAS = [
+    # Ejemplos: si querés sacar ligas juveniles, femenino, amistosos o alguna liga puntual:
+    "U19",
+    "U20",
+    "U21",
+    "Sub-20",
+    "Friendly",
+    "Reserve",
+    "Women",
+    "Youth",
+    # "MLS",
+    # "Saudi Pro League",
+]
+
+# ==========================================
+# 2. REGLAS FIJAS DE CANALES (ARGENTINA)
+# ==========================================
+# Como las APIs gratuitas no traen el canal local, asignamos por liga o deporte.
+REGLAS_CANALES = {
+    "Argentinian Primera Division": ["TNT Sports", "ESPN Premium"],
+    "Copa Argentina": ["TyC Sports"],
+    "Primera Nacional": ["TyC Sports", "TyC Sports Play"],
+    "UEFA Champions League": ["ESPN", "Fox Sports", "Disney+"],
+    "UEFA Europa League": ["ESPN", "Disney+"],
+    "Copa Libertadores": ["Fox Sports", "Telefe", "Disney+"],
+    "Copa Sudamericana": ["ESPN", "DSports", "Disney+"],
+    "English Premier League": ["ESPN", "Disney+"],
+    "Spanish La Liga": ["DSports", "ESPN", "Disney+"],
+    "Italian Serie A": ["ESPN", "Disney+"],
+    "NBA": ["ESPN 2", "Disney+", "NBA League Pass"],
+}
+
+# Si la liga no está en la lista de arriba, pone un genérico según el deporte
+CANALES_POR_DEPORTE = {
+    "Soccer": ["ESPN", "Disney+"],
+    "Basketball": ["ESPN 2", "Disney+"],
+    "Tennis": ["ESPN 2", "Disney+"],
+}
+
+# Traducción de nombres de deportes al español
+TRADUCCION_DEPORTE = {
+    "Soccer": "Fútbol",
+    "Basketball": "Básquet",
+    "Tennis": "Tenis",
+    "Volleyball": "Vóley",
+    "Handball": "Handball",
+}
+
+# Mapeo simple de liga/país para la bandera
+def obtener_pais(liga, deporte):
+    liga_l = (liga or "").lower()
+    if "argentin" in liga_l:
+        return "AR"
+    if "english" in liga_l or "premier league" in liga_l:
+        return "GB"
+    if "spanish" in liga_l or "la liga" in liga_l:
+        return "ES"
+    if "italian" in liga_l or "serie a" in liga_l:
+        return "IT"
+    if "german" in liga_l or "bundesliga" in liga_l:
+        return "DE"
+    if "french" in liga_l or "ligue 1" in liga_l:
+        return "FR"
+    if "brazil" in liga_l or "brasileir" in liga_l:
+        return "BR"
+    if "nba" in liga_l or "mlb" in liga_l or "nfl" in liga_l:
+        return "US"
+    if "champions" in liga_l or "europa" in liga_l or "libertadores" in liga_l:
+        return "INT"
+    return "INT"
+
+
+def esta_excluido(evento):
+    deporte = (evento.get("strSport") or "").lower()
+    liga = (evento.get("strLeague") or "").lower()
+    titulo = (evento.get("strEvent") or "").lower()
+    texto_completo = f"{deporte} {liga} {titulo}"
+
+    if any(d.lower() in deporte for d in DEPORTES_EXCLUIDOS):
+        return True
+    if any(p.lower() in texto_completo for p in PALABRAS_EXCLUIDAS):
+        return True
+    return False
+
+
+def obtener_hora_argentina(fecha_str, hora_str):
+    if not fecha_str or not hora_str:
+        return "00:00"
+    try:
+        # TheSportsDB devuelve hora en UTC
+        hora_limpia = hora_str[:5]
+        dt_utc = datetime.strptime(f"{fecha_str} {hora_limpia}", "%Y-%m-%d %H:%M").replace(
+            tzinfo=timezone.utc
+        )
+        tz_ar = timezone(timedelta(hours=-3))
+        dt_ar = dt_utc.astimezone(tz_ar)
+        return dt_ar.strftime("%H:%M")
+    except Exception:
+        return hora_str[:5]
+
+
+def obtener_canales(liga, deporte):
+    if liga in REGLAS_CANALES:
+        return REGLAS_CANALES[liga]
+    for clave, canales in REGLAS_CANALES.items():
+        if clave.lower() in (liga or "").lower():
+            return canales
+    return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
+
+
+def main():
+    # Fecha de hoy en Argentina (UTC-3)
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+
+    # Consultamos TheSportsDB (key pública gratuita "3")
+    url = f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={hoy}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    eventos_raw = data.get("events") or []
+    agenda = []
+
+    for ev in eventos_raw:
+        if esta_excluido(ev):
+            continue
+
+        deporte_en = ev.get("strSport") or ""
+        liga = ev.get("strLeague") or ""
+        titulo = (ev.get("strEvent") or "").strip()
+        if not titulo:
+            continue
+
+        hora_ar = obtener_hora_argentina(ev.get("dateEvent"), ev.get("strTime"))
+        agenda.append({
+            "hora": hora_ar,
+            "pais": obtener_pais(liga, deporte_en),
+            "deporte": TRADUCCION_DEPORTE.get(deporte_en, deporte_en),
+            "evento": titulo,
+            "canales": obtener_canales(liga, deporte_en),
+        })
+
+    # Ordenar por hora de inicio
+    agenda.sort(key=lambda x: x["hora"])
+
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=2)
+
+    print(f"Listo: se guardaron {len(agenda)} eventos en agenda.json para el {hoy}.")
+
+
+if __name__ == "__main__":
+    main()
+Cómo usar el filtro
+Para ocultar un deporte entero, solo agregalo (o descomentá el #) en DEPORTES_EXCLUIDOS.
+
+Para ocultar una liga, categoría o equipo puntual, agregá la palabra en PALABRAS_EXCLUIDAS (no distingue mayúsculas de minúsculas).
+
+Cada vez que quieras cambiar los filtros, editás esas dos listas directo en GitHub y ejecutás el workflow desde la pestaña Actions.
+
+Si también querés, te puedo sumar un botón de filtro visual directo en el HTML para ocultar/mostrar deportes desde el celu o la tele con un clic.
+
+Siii. Me generas una última vista previa antes de arrancarlo a funcionar?
+
+¡De una! Acá tenés la versión final de agenda-deportiva.html lista para subir como index.html a tu repositorio de GitHub, con:
+
+Tema verde oscuro de alto contraste (#07130d / #4ade80).
+
+Texto completo en celular (sin puntos suspensivos en nombres largos).
+
+Banderas SVG limpias y canales desplegables al hacer clic (o OK en el control de la TV).
+
+Botón de filtro visual en la parte superior para ocultar/mostrar deportes con un solo toque (y si lo preferís, también podés ocultar todo lo que no sea fútbol).
+
+Conexión automática a agenda.json (con respaldo de datos de prueba para que puedas probarla ahora mismo en la vista previa).
+
+I will now update agenda-deportiva.html to add the final touches ready for GitHub Pages: a compact visual sport filter bar with localStorage persistence, support for all requested country flags (AR, ES, GB, IT, DE, FR, BR, US, INT), an extended A- / A+ font scale (85% to 145%), color-coded badges for additional Argentine channels (including Fox Sports and Telefe), and a subtle footer indicator showing whether it is displaying live data from agenda.json or preview sample data.
+
+Agenda Deportiva - Versión Final (TV y Celular)
+
+
+
+I updated Agenda Deportiva (agenda-deportiva.html) to the final version ready for GitHub Pages:
+
+Visual sport filter bar: Compact, horizontally scrollable pill toggles (Todos, Fútbol, Básquet, Tenis, Vóley, etc.) right under the header, saved automatically in localStorage.
+
+Full flag & channel support: Added SVG flags for AR, ES, GB, IT, DE, FR, BR, US, and INT, plus high-contrast badges for Fox Sports and Telefe.
+
+Accessibility & mobile wrap: Extended A- / A+ scaling from 85% to 145%, kept full multi-line wrapping for long team names on mobile (no ...), and added a subtle footer note indicating whether you are viewing live data from agenda.json or preview sample data.
+
+Hit Preview to test the final version before uploading it as index.html to your repository!
+
+Bueno. Ya quisiera arrancar para que funcione. Me podrías ayudar con el paso a paso? Recorda que tengo poca experiencia y el objetivo de la página, hacer que aparezcan los eventos que se van a jugar durante el día
+
+¡Vamos con eso! La idea es dejarlo andando 100% gratis y sin instalar nada pesado en tu PC, usando exactamente el flujo que ya conocés de GitHub Pages (como hiciste con FabriSiles18/guia-cocina-mcdonalds), sumando GitHub Actions para que agenda.json se actualice solo todos los días.
+
+Paso 1: Crear el repositorio en GitHub
+Entrá a GitHub con tu cuenta (FabriSiles18) y creá un repositorio nuevo, por ejemplo: agenda-deportiva.
+
+Dejalo en Public (para que GitHub Pages funcione sin vueltas) y marcá la opción de crear un README.md si querés.
+
+Paso 2: Subir la página (index.html)
+Descargá o copiá el código de agenda-deportiva.html de la última vista previa.
+
+Renombralo a index.html.
+
+En tu repo, tocá Add file → Upload files, subí index.html y hacé Commit changes.
+
+Paso 3: Crear el archivo agenda.json inicial
+Antes de que corra la automatización, creá un archivo vacío o con [] para que la web ya tenga el archivo listo desde el minuto cero:
+
+Tocá Add file → Create new file.
+
+Escribí el nombre agenda.json.
+
+Pegá solamente esto:
+
+JSON
+[]
+Guardá con Commit changes.
+
+Paso 4: Subir el script automático (actualizar.py)
+Tocá Add file → Create new file.
+
+Escribí el nombre actualizar.py.
+
+Pegá el script de Python que armamos antes (con los filtros de deportes/palabras excluidas y las reglas de canales).
+
+Guardá con Commit changes.
+
+Paso 5: Configurar la actualización diaria (GitHub Actions)
+Acá es donde se logra que aparezcan solos los eventos del día sin que tengas que entrar a editar nada:
+
+Tocá Add file → Create new file.
+
+Escribí exactamente esta ruta (GitHub crea las carpetas solo):
+.github/workflows/agenda.yml
+
+Pegá este contenido:
+
+YAML
+
+Tree
+
+Código
+name
+:
+Actualizar Agenda Deportiva
+
+Copy path
+
+on
+:
+
+Copy path
+
+schedule
+:
+
+Copy path
+
+0
+:
+1 key
+
+Copy path
+workflow_dispatch
+:
+null
+
+Copy path
+
+permissions
+:
+
+Copy path
+contents
+:
+write
+
+Copy path
+
+jobs
+:
+
+Copy path
+
+actualizar
+:
+
+Copy path
+runs-on
+:
+ubuntu-latest
+
+Copy path
+
+steps
+:
+4 elementos
+
+Copy path
+Guardá con Commit changes.
+
+Paso 6: Probarlo a mano por primera vez
+Entrá a la pestaña Actions de tu repositorio.
+
+Elegí Actualizar Agenda Deportiva.
+
+Tocá Run workflow y esperá unos segundos hasta que el tilde quede verde.
+
+Volvé a la raíz del repo y verificá que agenda.json ahora tenga eventos adentro (si hoy hay pocos o ninguno en la API gratuita, puede quedar corto o vacío).
+
+Paso 7: Activar GitHub Pages (el link para la TV y el celu)
+Andá a Settings → Pages.
+
+En Branch, elegí main y carpeta `/ (root), y tocá Save.
+
+En 1 o 2 minutos vas a tener tu link público (del estilo [https://fabrisiles18.github.io/agenda-deportiva/](https://fabrisiles18.github.io/agenda-deportiva/)).
+
+Abrí ese link en el celular y en el navegador de la TV (y si querés, guardalo en Favoritos / Pantalla de inicio).
+
+Un detalle importante para no frustrarte el primer día
+Si al correr actualizar.py te devuelve pocos partidos o agenda.json queda vacío, no es que tu página esté rota: las APIs gratuitas a veces no cubren todos los torneos del día. En ese caso, lo más rápido es revisar el log de Actions para ver cuántos eventos devolvió la API y, si hace falta, sumar una segunda fuente o ajustar los filtros.
+
+Cuando hagas el primer Run workflow, ¿querés que revisemos juntos si agenda.json se llenó bien o si hay que ajustar algún filtro?
+
+si, agenda.json quedo vacia
+
+En la captura se ve que agenda.json sigue con el [] inicial del commit Add files via upload, es decir, el workflow de GitHub Actions todavía no escribió ningún commit nuevo encima (o falló antes de hacer git push / no llegó a traer eventos).   
+image_09b573.png
+
+1. Revisar qué pasó en Actions
+Entrá a la pestaña Actions del repo agenda-deportiva.
+
+Hacé clic en la última ejecución de Actualizar Agenda Deportiva.
+
+Mirá dos cosas:
+
+Si tiene X roja, abrí el paso Descargar agenda del día o Publicar cambios en agenda.json para ver el error exacto (un clásico es 403/401 o bloqueo de la API gratuita de TheSportsDB desde las IPs de GitHub Actions, o falta de permisos de escritura).
+
+Si tiene tilde verde, abrí Descargar agenda del día y fijate qué imprimió (se guardaron 0 eventos...). Si la API devolvió vacío para hoy, no hay nada que commitear.
+
+2. Reemplazar actualizar.py con respaldo y logs claros
+La key pública 3 de TheSportsDB a veces devuelve null o corta desde servidores en la nube. Podés cambiar tu actualizar.py por esta versión que:
+
+Imprime cuántos eventos crudos trajo la API y cuántos pasaron los filtros (para ver al instante si el problema es la API o el filtro).
+
+Si eventsday.php viene vacío o da error, no pisa con [] a ciegas: prueba un endpoint alternativo de TheSportsDB (eventsnextleague para ligas clave) y, si sigue sin haber nada, deja un aviso claro en consola.
+
+Python
+import json
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+DEPORTES_EXCLUIDOS = [
+    "cricket",
+    "rugby",
+    "darts",
+    "snooker",
+    "golf",
+    "ice hockey",
+    "american football",
+    "baseball",
+    "motorsport",
+]
+
+PALABRAS_EXCLUIDAS = [
+    "u19",
+    "u20",
+    "u21",
+    "sub-20",
+    "friendly",
+    "reserve",
+    "women",
+    "youth",
+]
+
+REGLAS_CANALES = {
+    "Argentinian Primera Division": ["TNT Sports", "ESPN Premium"],
+    "Copa Argentina": ["TyC Sports"],
+    "Primera Nacional": ["TyC Sports", "TyC Sports Play"],
+    "UEFA Champions League": ["ESPN", "Fox Sports", "Disney+"],
+    "UEFA Europa League": ["ESPN", "Disney+"],
+    "Copa Libertadores": ["Fox Sports", "Telefe", "Disney+"],
+    "Copa Sudamericana": ["ESPN", "DSports", "Disney+"],
+    "English Premier League": ["ESPN", "Disney+"],
+    "Spanish La Liga": ["DSports", "ESPN", "Disney+"],
+    "Italian Serie A": ["ESPN", "Disney+"],
+    "NBA": ["ESPN 2", "Disney+", "NBA League Pass"],
+}
+
+CANALES_POR_DEPORTE = {
+    "Soccer": ["ESPN", "Disney+"],
+    "Basketball": ["ESPN 2", "Disney+"],
+    "Tennis": ["ESPN 2", "Disney+"],
+}
+
+TRADUCCION_DEPORTE = {
+    "Soccer": "Fútbol",
+    "Basketball": "Básquet",
+    "Tennis": "Tenis",
+    "Volleyball": "Vóley",
+    "Handball": "Handball",
+}
+
+LIGAS_RESPALDO_IDS = [
+    ("4422", "AR"),   # Liga Profesional Argentina
+    ("4328", "GB"),   # Premier League
+    ("4335", "ES"),   # La Liga
+    ("4332", "IT"),   # Serie A
+    ("4480", "INT"),  # Champions League
+    ("4387", "US"),   # NBA
+]
+
+
+def obtener_pais(liga, pais_default="INT"):
+    liga_l = (liga or "").lower()
+    if "argentin" in liga_l:
+        return "AR"
+    if "english" in liga_l or "premier league" in liga_l:
+        return "GB"
+    if "spanish" in liga_l or "la liga" in liga_l:
+        return "ES"
+    if "italian" in liga_l or "serie a" in liga_l:
+        return "IT"
+    if "german" in liga_l or "bundesliga" in liga_l:
+        return "DE"
+    if "french" in liga_l or "ligue 1" in liga_l:
+        return "FR"
+    if "brazil" in liga_l or "brasileir" in liga_l:
+        return "BR"
+    if "nba" in liga_l or "mlb" in liga_l or "nfl" in liga_l:
+        return "US"
+    if "champions" in liga_l or "europa" in liga_l or "libertadores" in liga_l:
+        return "INT"
+    return pais_default
+
+
+def esta_excluido(evento):
+    deporte = (evento.get("strSport") or "").lower()
+    liga = (evento.get("strLeague") or "").lower()
+    titulo = (evento.get("strEvent") or "").lower()
+    texto = f"{deporte} {liga} {titulo}"
+    return any(d in deporte for d in DEPORTES_EXCLUIDOS) or any(
+        p in texto for p in PALABRAS_EXCLUIDAS
+    )
+
+
+def obtener_hora_argentina(fecha_str, hora_str):
+    if not fecha_str or not hora_str:
+        return "00:00"
+    try:
+        hora_limpia = hora_str[:5]
+        dt_utc = datetime.strptime(f"{fecha_str} {hora_limpia}", "%Y-%m-%d %H:%M").replace(
+            tzinfo=timezone.utc
+        )
+        return dt_utc.astimezone(timezone(timedelta(hours=-3))).strftime("%H:%M")
+    except Exception:
+        return hora_str[:5]
+
+
+def obtener_canales(liga, deporte):
+    if liga in REGLAS_CANALES:
+        return REGLAS_CANALES[liga]
+    for clave, canales in REGLAS_CANALES.items():
+        if clave.lower() in (liga or "").lower():
+            return canales
+    return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
+
+
+def fetch_json(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def normalizar_evento(ev, pais_fallback="INT"):
+    if esta_excluido(ev):
+        return None
+    deporte_en = ev.get("strSport") or ""
+    liga = ev.get("strLeague") or ""
+    titulo = (ev.get("strEvent") or "").strip()
+    if not titulo:
+        return None
+    return {
+        "hora": obtener_hora_argentina(ev.get("dateEvent"), ev.get("strTime")),
+        "pais": obtener_pais(liga, pais_fallback),
+        "deporte": TRADUCCION_DEPORTE.get(deporte_en, deporte_en),
+        "evento": titulo,
+        "canales": obtener_canales(liga, deporte_en),
+    }
+
+
+def main():
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+    agenda = []
+
+    try:
+        data = fetch_json(f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={hoy}")
+        eventos_raw = data.get("events") or []
+        print(f"eventsday ({hoy}): {len(eventos_raw)} eventos crudos")
+        for ev in eventos_raw:
+            item = normalizar_evento(ev)
+            if item:
+                agenda.append(item)
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        print(f"Aviso en eventsday: {e}")
+
+    if not agenda:
+        print("Probando respaldo por ligas para el día de hoy...")
+        vistos = set()
+        for league_id, pais_fb in LIGAS_RESPALDO_IDS:
+            try:
+                data = fetch_json(
+                    f"https://www.thesportsdb.com/api/v1/json/3/eventsnextleague.php?id={league_id}"
+                )
+                for ev in data.get("events") or []:
+                    if ev.get("dateEvent") != hoy:
+                        continue
+                    item = normalizar_evento(ev, pais_fb)
+                    if item:
+                        clave = (item["hora"], item["evento"])
+                        if clave not in vistos:
+                            vistos.add(clave)
+                            agenda.append(item)
+            except Exception as e:
+                print(f"Liga {league_id} sin respuesta: {e}")
+
+    agenda.sort(key=lambda x: x["hora"])
+
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=2)
+
+    print(f"Guardados {len(agenda)} eventos en agenda.json para {hoy}.")
+
+
+if __name__ == "__main__":
+    main()
+3. Verificar permisos del workflow y correrlo de nuevo
+En Settings → Actions → General, bajá hasta Workflow permissions y asegurá que esté en Read and write permissions (si está en Read only, git push falla).
+
+Volvé a Actions → Actualizar Agenda Deportiva → Run workflow.
+
+Si después de eso sigue saliendo 0 eventos, pegame acá la salida del log de Descargar agenda del día y vemos qué está devolviendo la API.
+
+me sale asi en el workflow
+
+¡Ahí está el culpable! El error es urllib.error.HTTPError: HTTP Error 403: Forbidden en urllib.request.urlopen dentro de actualizar.py. Eso significa que TheSportsDB está bloqueando las peticiones que salen desde los servidores de GitHub Actions (con la key gratuita 3 o por el User-Agent / IP de nube), y como el try/except anterior solo atrapaba URLError (no HTTPError), el script se cortó antes de llegar al respaldo.   
+image_09b62b.png
+
+Solución rápida en actualizar.py
+Cambiá el except para que también atrape urllib.error.HTTPError (así no tumba todo el workflow).
+
+Agregá un respaldo de fuentes públicas alternativas (por ejemplo, feeds/APIs abiertas de deportes o tu propio fallback) y, si ninguna fuente responde, conservá el agenda.json anterior en vez de pisarlo con [].
+
+Reemplazá tu actualizar.py por este:
+
+Python
+import json
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+DEPORTES_EXCLUIDOS = [
+    "cricket",
+    "rugby",
+    "darts",
+    "snooker",
+    "golf",
+    "ice hockey",
+    "american football",
+    "baseball",
+    "motorsport",
+]
+
+PALABRAS_EXCLUIDAS = [
+    "u19",
+    "u20",
+    "u21",
+    "sub-20",
+    "friendly",
+    "reserve",
+    "women",
+    "youth",
+]
+
+REGLAS_CANALES = {
+    "Argentinian Primera Division": ["TNT Sports", "ESPN Premium"],
+    "Copa Argentina": ["TyC Sports"],
+    "Primera Nacional": ["TyC Sports", "TyC Sports Play"],
+    "UEFA Champions League": ["ESPN", "Fox Sports", "Disney+"],
+    "UEFA Europa League": ["ESPN", "Disney+"],
+    "Copa Libertadores": ["Fox Sports", "Telefe", "Disney+"],
+    "Copa Sudamericana": ["ESPN", "DSports", "Disney+"],
+    "English Premier League": ["ESPN", "Disney+"],
+    "Spanish La Liga": ["DSports", "ESPN", "Disney+"],
+    "Italian Serie A": ["ESPN", "Disney+"],
+    "NBA": ["ESPN 2", "Disney+", "NBA League Pass"],
+}
+
+CANALES_POR_DEPORTE = {
+    "Soccer": ["ESPN", "Disney+"],
+    "Basketball": ["ESPN 2", "Disney+"],
+    "Tennis": ["ESPN 2", "Disney+"],
+}
+
+TRADUCCION_DEPORTE = {
+    "Soccer": "Fútbol",
+    "Basketball": "Básquet",
+    "Tennis": "Tenis",
+    "Volleyball": "Vóley",
+    "Handball": "Handball",
+}
+
+
+def obtener_pais(liga, pais_default="INT"):
+    liga_l = (liga or "").lower()
+    if "argentin" in liga_l or "liga profesional" in liga_l:
+        return "AR"
+    if "english" in liga_l or "premier" in liga_l:
+        return "GB"
+    if "spanish" in liga_l or "la liga" in liga_l:
+        return "ES"
+    if "italian" in liga_l or "serie a" in liga_l:
+        return "IT"
+    if "german" in liga_l or "bundesliga" in liga_l:
+        return "DE"
+    if "french" in liga_l or "ligue 1" in liga_l:
+        return "FR"
+    if "brazil" in liga_l or "brasileir" in liga_l:
+        return "BR"
+    if "nba" in liga_l or "mlb" in liga_l or "nfl" in liga_l:
+        return "US"
+    if "champions" in liga_l or "europa" in liga_l or "libertadores" in liga_l:
+        return "INT"
+    return pais_default
+
+
+def esta_excluido(evento):
+    deporte = (evento.get("strSport") or "").lower()
+    liga = (evento.get("strLeague") or "").lower()
+    titulo = (evento.get("strEvent") or "").lower()
+    texto = f"{deporte} {liga} {titulo}"
+    return any(d in deporte for d in DEPORTES_EXCLUIDOS) or any(
+        p in texto for p in PALABRAS_EXCLUIDAS
+    )
+
+
+def obtener_hora_argentina(fecha_str, hora_str):
+    if not fecha_str or not hora_str:
+        return "00:00"
+    try:
+        hora_limpia = hora_str[:5]
+        dt_utc = datetime.strptime(f"{fecha_str} {hora_limpia}", "%Y-%m-%d %H:%M").replace(
+            tzinfo=timezone.utc
+        )
+        return dt_utc.astimezone(timezone(timedelta(hours=-3))).strftime("%H:%M")
+    except Exception:
+        return hora_str[:5]
+
+
+def obtener_canales(liga, deporte):
+    if liga in REGLAS_CANALES:
+        return REGLAS_CANALES[liga]
+    for clave, canales in REGLAS_CANALES.items():
+        if clave.lower() in (liga or "").lower():
+            return canales
+    return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
+
+
+def fetch_json(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            "Accept": "application/json, text/plain, */*",
+            "Referer": "https://www.thesportsdb.com/",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def cargar_agenda_previa():
+    try:
+        with open("agenda.json", "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def obtener_espn_scoreboard(deporte_path, liga_path, deporte_nombre, pais_fb):
+    """Respaldo público de scoreboard (sin API key) para fútbol y básquet."""
+    url = f"https://site.api.espn.com/apis/site/v2/sports/{deporte_path}/{liga_path}/scoreboard"
+    data = fetch_json(url)
+    eventos = []
+    for ev in data.get("events") or []:
+        titulo = (ev.get("name") or ev.get("shortName") or "").strip()
+        if not titulo:
+            continue
+        liga = (data.get("leagues") or [{}])[0].get("name") or liga_path
+        fake_ev = {"strSport": deporte_nombre, "strLeague": liga, "strEvent": titulo}
+        if esta_excluido(fake_ev):
+            continue
+
+        fecha_iso = ev.get("date") or ""
+        hora_ar = "00:00"
+        if fecha_iso:
+            try:
+                dt_utc = datetime.fromisoformat(fecha_iso.replace("Z", "+00:00"))
+                hora_ar = dt_utc.astimezone(timezone(timedelta(hours=-3))).strftime("%H:%M")
+            except Exception:
+                pass
+
+        eventos.append({
+            "hora": hora_ar,
+            "pais": obtener_pais(liga, pais_fb),
+            "deporte": TRADUCCION_DEPORTE.get(deporte_nombre, deporte_nombre),
+            "evento": titulo,
+            "canales": obtener_canales(liga, deporte_nombre),
+        })
+    return eventos
+
+
+def main():
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+    agenda = []
+    fuente_ok = False
+
+    # 1. Intento principal: TheSportsDB (puede dar 403 en runners de GitHub)
+    try:
+        data = fetch_json(f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={hoy}")
+        fuente_ok = True
+        for ev in data.get("events") or []:
+            if esta_excluido(ev):
+                continue
+            deporte_en = ev.get("strSport") or ""
+            liga = ev.get("strLeague") or ""
+            titulo = (ev.get("strEvent") or "").strip()
+            if not titulo:
+                continue
+            agenda.append({
+                "hora": obtener_hora_argentina(ev.get("dateEvent"), ev.get("strTime")),
+                "pais": obtener_pais(liga, "INT"),
+                "deporte": TRADUCCION_DEPORTE.get(deporte_en, deporte_en),
+                "evento": titulo,
+                "canales": obtener_canales(liga, deporte_en),
+            })
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        print(f"Aviso TheSportsDB: {e}")
+
+    # 2. Respaldo: scoreboards públicos (ESPN)
+    if not agenda:
+        fuentes_espn = [
+            ("soccer", "arg.1", "Soccer", "AR"),
+            ("soccer", "uefa.champions", "Soccer", "INT"),
+            ("soccer", "eng.1", "Soccer", "GB"),
+            ("soccer", "esp.1", "Soccer", "ES"),
+            ("soccer", "ita.1", "Soccer", "IT"),
+            ("basketball", "nba", "Basketball", "US"),
+        ]
+        vistos = set()
+        for dep_p, lig_p, dep_n, pais_fb in fuentes_espn:
+            try:
+                items = obtener_espn_scoreboard(dep_p, lig_p, dep_n, pais_fb)
+                if items:
+                    fuente_ok = True
+                for it in items:
+                    clave = (it["hora"], it["evento"])
+                    if clave not in vistos:
+                        vistos.add(clave)
+                        agenda.append(it)
+            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+                print(f"Aviso ESPN {lig_p}: {e}")
+
+    if not agenda and not fuente_ok:
+        previa = cargar_agenda_previa()
+        print(f"Ninguna fuente respondió. Conservando {len(previa)} eventos previos.")
+        return
+
+    agenda.sort(key=lambda x: x["hora"])
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=2)
+
+    print(f"Guardados {len(agenda)} eventos en agenda.json para {hoy}.")
+
+
+if __name__ == "__main__":
+    main()
+Si ESPN también devuelve 403 desde GitHub
+Algunas APIs sin clave bloquean IPs de datacenters. Si al correr Actions te vuelve a pasar, la alternativa más sólida y sin bloqueos es API-Football (con su plan gratuito de 100 requests/día, guardando la clave en Settings → Secrets and variables → Actions como APIFOOTBALL_KEY).
+
+Probá este cambio y decime qué imprime en Actions.
+
+pude hacerlo funcionar con el anterior codigo de python que me mandaste, pero la pagina sale asi como en la vista previa, me olvide de hacer algo mas?
+
+No te preocupes, no es que esté todo mal: abajo de todo dice «Vista previa: mostrando datos de ejemplo», así que tu index.html está activando el respaldo de prueba en vez de dibujar agenda.json.   
+image_0a0ca4.png
+
+Lo más probable es que te falte revisar uno de estos 4 puntos:
+
+Confirmar que agenda.json tenga partidos adentro: Entrá al repo en GitHub y abrí agenda.json. Si sigue en [] (o tiene un error de formato), la web no tiene nada real para mostrar.
+
+Probar el JSON directo en el navegador: Abrí [https://fabrisiles18.github.io/agenda-deportiva/agenda.json](https://fabrisiles18.github.io/agenda-deportiva/agenda.json). Si te da 404 o ves [], GitHub Pages todavía no está sirviendo el archivo actualizado.
+
+Revisar la condición de respaldo en index.html: Muchas vistas previas hacen algo como if (!Array.isArray(data) || data.length === 0) usarEjemplo(). Si hoy el script guardó [] (porque no había partidos en la API), la página te tapa el vacío con Boca vs. Racing.
+
+Forzar recarga / caché: En Brave (o en el celu/TV), probá en incógnito o recargá sin caché (Ctrl + Shift + R en PC) para descartar que haya quedado guardado el index.html o el JSON viejo.
+
+Si querés, pegá acá el principio de agenda.json (o decime si te abre bien el link directo del JSON) y te digo exactamente qué línea cambiar en index.html para que muestre los partidos reales o un cartel de «Sin eventos hoy».
+
+claro, agenda.json sigue dando esos corchetes
+
+Si agenda.json sigue en [], el problema está en el paso de actualización, no en el diseño de index.html (que simplemente hace fallback a los datos de ejemplo cuando el JSON está vacío).
+
+Causas más probables
+El actualizar.py que corriste es el anterior: En el log anterior fallaba con HTTP Error 403: Forbidden en TheSportsDB (o devolvía 0 eventos), y si no atrapaba el error o no tenía respaldo, terminaba sin escribir partidos reales.
+
+No hubo commit de salida del workflow: El workflow pudo haber corrido sin pisar agenda.json (por ejemplo, por permisos o porque el script salió antes de guardar).
+
+Hoy no hay partidos en la fuente consultada: Si la API gratuita no devuelve eventos para la fecha actual en UTC-3, el resultado legítimo es [].
+
+Qué hacer ahora mismo
+Entrá a Actions → última ejecución → abrí Descargar agenda del día y fijate qué imprimió al final (Aviso... o Guardados X eventos).
+
+Si te sigue dando 403 o 0 eventos, reemplazá actualizar.py por la versión con respaldo (o usá API-Football con su free tier y secret APIFOOTBALL_KEY) y revisá que en Settings → Actions → General esté activo Read and write permissions.
+
+Ejecutá Run workflow de nuevo y verificá el historial de commits de agenda.json (no solo el contenido).
+
+¿Qué línea exacta te aparece en el log de Actions en esa última corrida?
+
+esto sale en la parte de action
+
+El workflow Actualizar Agenda Deportiva #2 ya terminó en verde (hace 3 minutos) y pages build and deployment también salió en verde (hace 2 minutos), así que el código ya corrió sin caerse y GitHub Pages publicó el último cambio. Si agenda.json sigue mostrando [], el motivo más probable es que el script terminó con 0 eventos (o que la API/fuente no devolvió partidos para hoy) y el paso de git hizo Sin cambios sin pisar el archivo.   
+image_0a107e.png
+
+1
+Revisar el log de la corrida #2
+Pestaña Actions
+Entrá a Actualizar Agenda Deportiva #2 (la que tiene tilde verde) y abrí los pasos Descargar agenda del día y Publicar cambios en agenda.json.
+Verificación: Confirmás si imprimió Guardados 0 eventos (o un aviso de fuente sin respuesta) y si el paso de git mostró Sin cambios.
+
+2
+Confirmar agenda.json en el repo
+Pestaña Code
+Abrí agenda.json en la rama main y mirá el mensaje del último commit arriba del archivo.
+Verificación: Si el commit sigue siendo el inicial (o no cambió la hora), el workflow no escribió datos nuevos.
+
+3
+Probar el JSON directo en el navegador
+GitHub Pages
+Abrí [https://fabrisiles18.github.io/agenda-deportiva/agenda.json](https://fabrisiles18.github.io/agenda-deportiva/agenda.json) en una pestaña nueva o en incógnito.
+Verificación: Ves exactamente el contenido que está leyendo index.html; si sigue en [], la web va a seguir cayendo en los datos de ejemplo.
+
+Si en el log de Actualizar Agenda Deportiva #2 te figura 0 eventos (o un aviso de respaldo sin datos), el siguiente paso es cambiar la fuente de actualizar.py a una API con clave gratuita (como API-Football en un secret APIFOOTBALL_KEY) o sumar un feed que sí devuelva partidos del día.
+
+si, habria que cmabiarla porque sale de esta forma
+
+Confirmado: TheSportsDB está devolviendo HTTP Error 403: Forbidden tanto en eventsday como en todas las ligas de respaldo (4422, 4328, 4335, 4332, 4480, 4387), y por eso el script termina guardando 0 eventos para el 2026-12-18.   
+image_0a1463.png
+
+La solución más rápida y estable sin tocar nada más en tu repo es cambiar actualizar.py para que consulte scoreboards públicos de ESPN (fútbol, básquet y ligas principales) como fuente principal y conserve el agenda.json previo si todas las fuentes fallan.
+
+1
+Reemplazar el script por la fuente ESPN
+GitHub → actualizar.py
+Abrí actualizar.py en tu repositorio agenda-deportiva, tocá el ícono de editar (lápiz), borrá el contenido actual y pegá el código de abajo.
+Verificación: Al guardar el commit en main, el archivo muestra la nueva función obtener_espn_scoreboard sin referencias a thesportsdb.com.
+
+2
+Ejecutar el workflow a mano
+GitHub → Actions
+Andá a Actions → Actualizar Agenda Deportiva → Run workflow → Run workflow y esperá a que termine en verde.
+Verificación: En el paso Descargar agenda del día ya no aparece HTTP Error 403: Forbidden y se imprime Guardados X eventos en agenda.json.
+
+3
+Comprobar los datos reales en la web
+GitHub Pages
+Abrí [https://fabrisiles18.github.io/agenda-deportiva/agenda.json](https://fabrisiles18.github.io/agenda-deportiva/agenda.json) y luego recargá la página principal en incógnito (Ctrl + Shift + R).
+Verificación: El JSON muestra objetos con hora, pais, deporte, evento y canales, y desaparece el aviso de vista previa de ejemplo.
+
+Python
+import json
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+DEPORTES_EXCLUIDOS = [
+    "cricket",
+    "rugby",
+    "darts",
+    "snooker",
+    "golf",
+    "ice hockey",
+    "american football",
+    "baseball",
+    "motorsport",
+]
+
+PALABRAS_EXCLUIDAS = [
+    "u19",
+    "u20",
+    "u21",
+    "sub-20",
+    "friendly",
+    "reserve",
+    "women",
+    "youth",
+]
+
+REGLAS_CANALES = {
+    "primera división": ["TNT Sports", "ESPN Premium"],
+    "argentina": ["TNT Sports", "ESPN Premium"],
+    "copa argentina": ["TyC Sports"],
+    "champions league": ["ESPN", "Fox Sports", "Disney+"],
+    "europa league": ["ESPN", "Disney+"],
+    "libertadores": ["Fox Sports", "Telefe", "Disney+"],
+    "sudamericana": ["ESPN", "DSports", "Disney+"],
+    "premier league": ["ESPN", "Disney+"],
+    "la liga": ["DSports", "ESPN", "Disney+"],
+    "serie a": ["ESPN", "Disney+"],
+    "bundesliga": ["ESPN", "Disney+"],
+    "ligue 1": ["ESPN", "Disney+"],
+    "nba": ["ESPN 2", "Disney+", "NBA League Pass"],
+}
+
+CANALES_POR_DEPORTE = {
+    "Soccer": ["ESPN", "Disney+"],
+    "Basketball": ["ESPN 2", "Disney+"],
+    "Tennis": ["ESPN 2", "Disney+"],
+}
+
+TRADUCCION_DEPORTE = {
+    "Soccer": "Fútbol",
+    "Basketball": "Básquet",
+    "Tennis": "Tenis",
+    "Volleyball": "Vóley",
+    "Handball": "Handball",
+}
+
+FUENTES_ESPN = [
+    ("soccer", "arg.1", "Soccer", "AR"),
+    ("soccer", "conmebol.libertadores", "Soccer", "INT"),
+    ("soccer", "conmebol.sudamericana", "Soccer", "INT"),
+    ("soccer", "uefa.champions", "Soccer", "INT"),
+    ("soccer", "uefa.europa", "Soccer", "INT"),
+    ("soccer", "eng.1", "Soccer", "GB"),
+    ("soccer", "esp.1", "Soccer", "ES"),
+    ("soccer", "ita.1", "Soccer", "IT"),
+    ("soccer", "ger.1", "Soccer", "DE"),
+    ("soccer", "fra.1", "Soccer", "FR"),
+    ("basketball", "nba", "Basketball", "US"),
+]
+
+
+def obtener_pais(liga, pais_default="INT"):
+    liga_l = (liga or "").lower()
+    if "argentin" in liga_l or "liga profesional" in liga_l:
+        return "AR"
+    if "english" in liga_l or "premier" in liga_l:
+        return "GB"
+    if "spanish" in liga_l or "la liga" in liga_l:
+        return "ES"
+    if "italian" in liga_l or "serie a" in liga_l:
+        return "IT"
+    if "german" in liga_l or "bundesliga" in liga_l:
+        return "DE"
+    if "french" in liga_l or "ligue 1" in liga_l:
+        return "FR"
+    if "brazil" in liga_l or "brasileir" in liga_l:
+        return "BR"
+    if "nba" in liga_l or "mlb" in liga_l or "nfl" in liga_l:
+        return "US"
+    return pais_default
+
+
+def esta_excluido(deporte, liga, titulo):
+    texto = f"{deporte} {liga} {titulo}".lower()
+    if any(d in deporte.lower() for d in DEPORTES_EXCLUIDOS):
+        return True
+    return any(p in texto for p in PALABRAS_EXCLUIDAS)
+
+
+def obtener_canales(liga, deporte):
+    liga_l = (liga or "").lower()
+    for clave, canales in REGLAS_CANALES.items():
+        if clave in liga_l:
+            return canales
+    return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
+
+
+def fetch_json(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            "Accept": "application/json, text/plain, */*",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def cargar_agenda_previa():
+    try:
+        with open("agenda.json", "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def obtener_espn_scoreboard(deporte_path, liga_path, deporte_nombre, pais_fb, hoy_ar):
+    url = f"https://site.api.espn.com/apis/site/v2/sports/{deporte_path}/{liga_path}/scoreboard"
+    data = fetch_json(url)
+    liga = ((data.get("leagues") or [{}])[0]).get("name") or liga_path
+    tz_ar = timezone(timedelta(hours=-3))
+    eventos = []
+
+    for ev in data.get("events") or []:
+        titulo = (ev.get("name") or ev.get("shortName") or "").strip()
+        if not titulo or esta_excluido(deporte_nombre, liga, titulo):
+            continue
+
+        fecha_iso = ev.get("date") or ""
+        hora_ar = "00:00"
+        fecha_ar = hoy_ar
+        if fecha_iso:
+            try:
+                dt_ar = datetime.fromisoformat(fecha_iso.replace("Z", "+00:00")).astimezone(tz_ar)
+                fecha_ar = dt_ar.strftime("%Y-%m-%d")
+                hora_ar = dt_ar.strftime("%H:%M")
+            except Exception:
+                pass
+
+        if fecha_ar != hoy_ar:
+            continue
+
+        eventos.append({
+            "hora": hora_ar,
+            "pais": obtener_pais(liga, pais_fb),
+            "deporte": TRADUCCION_DEPORTE.get(deporte_nombre, deporte_nombre),
+            "evento": titulo,
+            "canales": obtener_canales(liga, deporte_nombre),
+        })
+    return eventos
+
+
+def main():
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+    agenda = []
+    vistos = set()
+    fuentes_ok = 0
+
+    for dep_p, lig_p, dep_n, pais_fb in FUENTES_ESPN:
+        try:
+            items = obtener_espn_scoreboard(dep_p, lig_p, dep_n, pais_fb, hoy)
+            fuentes_ok += 1
+            for it in items:
+                clave = (it["hora"], it["evento"])
+                if clave not in vistos:
+                    vistos.add(clave)
+                    agenda.append(it)
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            print(f"Aviso ESPN {lig_p}: {e}")
+
+    if fuentes_ok == 0:
+        previa = cargar_agenda_previa()
+        print(f"Ninguna fuente respondió. Conservando {len(previa)} eventos previos.")
+        return
+
+    agenda.sort(key=lambda x: x["hora"])
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=2)
+
+    print(f"Guardados {len(agenda)} eventos en agenda.json para {hoy}.")
+
+
+if __name__ == "__main__":
+    main()
+Si ESPN también llegara a bloquear las IP de GitHub Actions con 403, el siguiente paso es usar API-Football con su plan gratuito guardando la clave en Settings → Secrets and variables → Actions.
+
+estos fueron los resultados
+
+¡Ahora sí, funcionó perfecto! En el log se ve todo en verde:
+
+Descargar agenda del día: Guardados 3 eventos en agenda.json para 2026-12-18.
+
+Publicar cambios en agenda.json: 1 file changed, 32 insertions(+), 1 deletion(-) y el push a main (936dd8c..c5b8fbc) se completó sin errores.   
+image_0a1b87.png
+
+Próximos pasos para verlo en la TV y el celular
+Esperá 1 o 2 minutos a que termine el deploy automático de pages build and deployment.
+
+Abrí tu página ([https://fabrisiles18.github.io/agenda-deportiva/](https://fabrisiles18.github.io/agenda-deportiva/)) y recargá sin caché (Ctrl + Shift + R en PC, o cerrá y volvé a abrir en el celu/TV): ya tendrías que ver esos 3 eventos reales en lugar del aviso de «Vista previa: mostrando datos de ejemplo».
+
+Si en el futuro querés sumar más ligas o deportes (por ejemplo, Primera Nacional, Copa Argentina, tenis ATP o vóley), solo se agregan sus rutas en la lista FUENTES_ESPN de actualizar.py y el workflow se encarga solo todos los días a las 07:00 AM.
+
+¿Querés que agreguemos alguna otra liga o deporte a la lista, o primero te fijás cómo se ve en la tele y el celu?
+
+la verdad que se queda bastanmte corto mostrando solo 3 partidos, como podria hacer para que quede como la del angulo o parecido?
+
+Totalmente, 3 partidos se quedan re cortos comparado con la grilla completa de Al Angulo TV. Eso pasa porque en FUENTES_ESPN solo le pusimos 11 ligas puntuales y un viernes por la mañana muchas de esas ligas europeas todavía no jugaron o no tienen fecha completa hoy.
+
+Para que se llene de verdad y quede parecida a la de Al Angulo, tenés dos formas muy simples en actualizar.py:
+
+1. La más rápida y segura: pedir TODO el fútbol del día en ESPN (all)
+En lugar de consultar liga por liga, ESPN tiene un endpoint que te devuelve todos los partidos de fútbol del mundo en una sola llamada (y lo mismo para otros deportes), con lo cual pasás de 3 partidos a 30–80 en un segundo:
+
+soccer/all/scoreboard → Todo el fútbol del día (ligas locales, ascensos, copas, amistosos, ligas de Sudamérica, Europa, etc.).
+
+basketball/nba/scoreboard y basketball/mens-college-basketball/scoreboard → NBA y básquet.
+
+tennis/atp/scoreboard y tennis/wta/scoreboard → Tenis (ATP y WTA).
+
+2. Reemplazar FUENTES_ESPN en actualizar.py
+Solo tenés que cambiar el bloque de FUENTES_ESPN en tu actualizar.py por este (y si querés, también sumar las ligas de ascenso y Brasil):
+
+Python
+FUENTES_ESPN = [
+    ("soccer", "all", "Soccer", "INT"),
+    ("soccer", "arg.1", "Soccer", "AR"),
+    ("soccer", "arg.2", "Soccer", "AR"),
+    ("soccer", "bra.1", "Soccer", "BR"),
+    ("soccer", "uru.1", "Soccer", "INT"),
+    ("soccer", "chi.1", "Soccer", "INT"),
+    ("soccer", "col.1", "Soccer", "INT"),
+    ("soccer", "mex.1", "Soccer", "INT"),
+    ("basketball", "nba", "Basketball", "US"),
+    ("tennis", "atp", "Tennis", "INT"),
+    ("tennis", "wta", "Tennis", "INT"),
+]
+Tip extra: en obtener_espn_scoreboard, asegurate de pasarle la fecha ?dates=YYYYMMDD a la URL para que te traiga exactamente todos los partidos del día de hoy en lugar de solo la fecha destacada:
+
+Python
+fecha_espn = hoy_ar.replace("-", "")
+url = f"https://site.api.espn.com/apis/site/v2/sports/{deporte_path}/{liga_path}/scoreboard?dates={fecha_espn}"
+¿Qué pasa con los partidos que no querés ver?
+Como soccer/all te va a traer muchísimos partidos (incluso de ligas chicas), ahí es donde te viene genial usar PALABRAS_EXCLUIDAS en actualizar.py para limpiar los que no le interesan a tu abuelo (por ejemplo, juveniles, reservas, ligas de otros continentes, etc.).
+
+Si querés, actualizá ese bloque en actualizar.py y dale Run workflow en Actions: vas a ver cómo agenda.json salta de 3 a decenas de partidos al toque.
+
+y usando otra api? asi muestra partidos de aca tambien o de otras ligas, u eventos
+
+Sí, totalmente. Si querés que aparezcan partidos de Argentina (Liga Profesional, Copa Argentina, ascenso), de Europa, de otras ligas y otros deportes en una sola llamada por día, la mejor opción gratuita hoy es API-Football / API-Sports.
+
+Por qué te conviene cambiar a API-Sports (API-Football)
+Cobertura gigante: tiene más de 1.200 ligas y copas de fútbol (incluyendo torneos argentinos, sudamericanos y europeos) en un solo lugar.
+
+Gratis sin tarjeta: el plan gratuito te da 100 pedidos por día. Como tu GitHub Action corre 1 sola vez a la mañana, con 1 pedido te trae todos los partidos del día en el mundo y te sobran 99.
+
+Más deportes con la misma cuenta: también incluye acceso gratuito a sus APIs de Básquet (NBA), Vóley, Handball, Fórmula 1, Rugby, etc.
+
+Paso a paso para conectarla en tu repo
+1. Sacar la clave gratuita
+Creá una cuenta gratis en api-sports.io o api-football.com.
+
+En el panel (Dashboard), copiá tu API Key.
+
+2. Guardar la clave en GitHub (para no dejarla pública)
+En tu repositorio agenda-deportiva, andá a Settings → Secrets and variables → Actions.
+
+Tocá New repository secret.
+
+Poné de nombre APIFOOTBALL_KEY y en Value pegá tu clave. Guardalo.
+
+3. Actualizar .github/workflows/agenda.yml
+Agregá el bloque env: en el paso de ejecutar el script para que Python pueda leer la clave:
+
+YAML
+
+Tree
+
+Código
+
+0
+:
+
+Copy path
+name
+:
+Descargar agenda del día
+
+Copy path
+
+env
+:
+
+Copy path
+APIFOOTBALL_KEY
+:
+${{ secrets.APIFOOTBALL_KEY }}
+
+Copy path
+run
+:
+python actualizar.py
+
+Copy path
+4. Reemplazar actualizar.py
+Este script consulta todo el fútbol del día con API-Football en una sola llamada, convierte el horario a hora de Argentina (UTC-3), filtra por tus palabras excluidas y arma el mismo agenda.json que ya lee tu index.html:
+
+Python
+import json
+import os
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+API_KEY = os.environ.get("APIFOOTBALL_KEY", "").strip()
+
+# Palabras para ocultar ligas o partidos que no quieras ver
+PALABRAS_EXCLUIDAS = [
+    "u19", "u20", "u21", "u23", "sub-20", "women", "femenino",
+    "reserve", "youth", "amateur", "friendly"
+]
+
+# Si querés priorizar/filtrar solo ciertos países o ligas, podés dejar esta lista vacía []
+# para que entre todo, o agregar nombres en minúscula (ej: "argentina", "spain", "england", "italy", "brazil")
+SOLO_PAISES = []
+
+REGLAS_CANALES = {
+    "liga profesional": ["TNT Sports", "ESPN Premium"],
+    "primera nacional": ["TyC Sports", "TyC Sports Play"],
+    "copa argentina": ["TyC Sports"],
+    "libertadores": ["Fox Sports", "Telefe", "Disney+"],
+    "sudamericana": ["ESPN", "DSports", "Disney+"],
+    "champions league": ["ESPN", "Fox Sports", "Disney+"],
+    "europa league": ["ESPN", "Disney+"],
+    "premier league": ["ESPN", "Disney+"],
+    "la liga": ["DSports", "ESPN", "Disney+"],
+    "serie a": ["ESPN", "Disney+"],
+    "bundesliga": ["ESPN", "Disney+"],
+    "ligue 1": ["ESPN", "Disney+"],
+}
+
+MAPA_PAIS = {
+    "Argentina": "AR",
+    "Spain": "ES",
+    "England": "GB",
+    "Italy": "IT",
+    "Germany": "DE",
+    "France": "FR",
+    "Brazil": "BR",
+    "USA": "US",
+    "World": "INT",
+}
+
+
+def obtener_canales(liga):
+    liga_l = (liga or "").lower()
+    for clave, canales in REGLAS_CANALES.items():
+        if clave in liga_l:
+            return canales
+    return ["ESPN", "Disney+"]
+
+
+def main():
+    if not API_KEY:
+        raise ValueError("Falta la variable de entorno APIFOOTBALL_KEY en GitHub Secrets.")
+
+    tz_ar = timezone(timedelta(hours=-3))
+    hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
+
+    url = f"https://v3.football.api-sports.io/fixtures?date={hoy}&timezone=America/Argentina/Buenos_Aires"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "x-apisports-key": API_KEY,
+            "Accept": "application/json",
+        },
+    )
+
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    partidos = data.get("response") or []
+    print(f"API-Football devolvió {len(partidos)} partidos en total para {hoy}.")
+
+    agenda = []
+    for p in partidos:
+        liga_info = p.get("league") or {}
+        liga_nombre = liga_info.get("name") or ""
+        pais_nombre = liga_info.get("country") or "World"
+
+        if SOLO_PAISES and pais_nombre.lower() not in SOLO_PAISES:
+            continue
+
+        equipos = p.get("teams") or {}
+        local = (equipos.get("home") or {}).get("name") or ""
+        visitante = (equipos.get("away") or {}).get("name") or ""
+        if not local or not visitante:
+            continue
+
+        texto = f"{pais_nombre} {liga_nombre} {local} {visitante}".lower()
+        if any(w in texto for w in PALABRAS_EXCLUIDAS):
+            continue
+
+        fecha_iso = (p.get("fixture") or {}).get("date") or ""
+        hora_ar = "00:00"
+        if fecha_iso:
+            try:
+                dt_ar = datetime.fromisoformat(fecha_iso).astimezone(tz_ar)
+                hora_ar = dt_ar.strftime("%H:%M")
+            except Exception:
+                pass
+
+        agenda.append({
+            "hora": hora_ar,
+            "pais": MAPA_PAIS.get(pais_nombre, "INT"),
+            "deporte": "Fútbol",
+            "evento": f"{local} vs {visitante}",
+            "canales": obtener_canales(liga_nombre),
+        })
+
+    agenda.sort(key=lambda x: x["hora"])
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=2)
+
+    print(f"Guardados {len(agenda)} eventos filtrados en agenda.json.")
+
+
+if __name__ == "__main__":
+    main()
+Tip: Si al correrlo ves que te trae demasiados partidos de países chicos, descomentá o llená SOLO_PAISES = ["argentina", "spain", "england", "italy", "germany", "france", "brazil", "world"] para dejar una grilla bien parecida a la de Al Angulo.
+
+ahi anduvo mejor, pero me salen un monton de partidos que no se ni que son jaja
+
+¡Jajaja sí, te trajo hasta el ascenso de Indonesia, Vietnam, Bangladesh e Israel! Eso pasó porque en el script dejamos SOLO_PAISES = [] vacío, así que API-Football mandó todo lo que se juega hoy en el planeta.   
+image_0a88bc.png
+
+Para limpiarlo y dejar solo los partidos que valen la pena (Argentina, copas internacionales y ligas grandes de Europa/Sudamérica), cambiá esa línea en tu actualizar.py:
+
+Python
+SOLO_PAISES = [
+    "argentina",
+    "brazil",
+    "uruguay",
+    "spain",
+    "england",
+    "italy",
+    "germany",
+    "france",
+    "portugal",
+    "world",  # Champions, Europa League, Libertadores, Sudamericana, Mundiales, etc.
+]
+Y si también querés asegurarte de que no se cuelen tercera o cuarta división de esos países (ej. ligas regionales de Inglaterra o España), podés sumar estas palabras en PALABRAS_EXCLUIDAS:
+
+Python
+PALABRAS_EXCLUIDAS = [
+    "u19", "u20", "u21", "u23", "sub-20", "women", "femenino",
+    "reserve", "youth", "amateur", "friendly",
+    "league two", "national league", "serie c", "serie d",
+    "tercera", "regional", "oberliga", "non league"
+]
+Guardás el cambio en actualizar.py, vas a Actions → Actualizar Agenda Deportiva → Run workflow, y en un minuto te queda una grilla mucho más limpia y parecida a la de Al Angulo para tu abuelo.
+
+esta bien asi?
+
+Sí, está perfecto de sintaxis (comillas, comas, llaves y corchetes bien cerrados) y te va a limpiar muchísimo la lista.   
+image_0a8c5f.png
+
+Solo tené en cuenta un detalle menor en MAPA_PAIS: tenés "USA": "US", pero en SOLO_PAISES no pusiste "usa" (si en algún momento querés que entren partidos de Estados Unidos, agregalo ahí también).   
+image_0a8c5f.png
+
+Si querés dejarlo todavía más pulido:
+
+Guardá el archivo en actualizar.py.
+
+Entrá a Actions → Actualizar Agenda Deportiva → Run workflow.
+
+Revisá agenda.json (y la web en incógnito) para confirmar que ya no aparezcan ligas de Asia/Medio Oriente o reservas.
+
+¿Querés probarlo así ahora o sumamos algún país más (como "portugal" o "uruguay")?
+
+perfecto, por ahora funciona bien, habria alguna forma de añadirle eso que triene esta referencia? como que dice la liga o esas cosas, la verdad no entiendo mucho de futbol
+
+¡Sí, es facilísimo! En tu actualizar.py ya tenés el nombre de la liga guardado en la variable liga_nombre, solo que hasta ahora no la estabas mostrando en el texto del evento.   
+image_0a9a71.png
+
+Para que te quede igual a la referencia (por ejemplo: Serie A: Frosinone vs Lazio o Copa de Francia: Nice vs Toulouse), solo tenés que cambiar una sola línea en tu archivo actualizar.py.   
+image_0a9a71.png
+
+Paso único en actualizar.py
+Buscá la parte donde se arma agenda.append(...) (al final del script) y cambiá esta línea:
+
+Python
+            "evento": f"{local} vs {visitante}",
+por esta:
+
+Python
+            "evento": f"{liga_nombre}: {local} vs {visitante}",
+¿Y si querés que además diga la liga en español?
+Como API-Football trae algunas ligas en inglés (por ejemplo "Coupe de France" o "League Cup"), podés dejarlo tal cual (la mayoría como Serie A, Bundesliga, La Liga, Premier League o Champions League se entienden perfecto en todo el mundo) o agregar un traductor chiquito arriba de main() si algún nombre no te gusta.
+
+Guardás el cambio en actualizar.py, corrés Actions → Actualizar Agenda Deportiva → Run workflow, y en un minuto tu página ya te muestra la liga adelante de cada partido sin tener que tocar el index.html.
+
+excelente, me gustaria si podes ayudarme a añadirle esa opcione para poder instalarla en el celu o en una google tv de forma facil, se puede?
+
+Sí, se puede sin instalar nada en la nube ni pagar servidores: el camino más directo es convertir tu web en una PWA (Progressive Web App) agregando dos archivos en la raíz del repo (manifest.json y sw.js) y enlazándolos en index.html. Con eso en Android/iPhone aparece Agregar a pantalla de inicio / Instalar app, y en Google TV podés abrirla desde un navegador compatible (o encapsular la URL como app/atajo).
+
+1
+Crear manifest.json
+Raíz del repo
+En GitHub, creá manifest.json con el nombre de la app, start_url apuntando a /agenda-deportiva/, display: "standalone" y el tema verde (#07130d / #22c55e).
+Verificación: Al abrir [https://fabrisiles18.github.io/agenda-deportiva/manifest.json](https://fabrisiles18.github.io/agenda-deportiva/manifest.json) ves el JSON sin error 404.
+
+2
+Crear sw.js (Service Worker)
+Raíz del repo
+Creá sw.js para cachear el cascarón visual (index.html, manifest.json) y pedir agenda.json siempre actualizado de red (con respaldo en caché si se corta internet).
+Verificación: Al abrir [https://fabrisiles18.github.io/agenda-deportiva/sw.js](https://fabrisiles18.github.io/agenda-deportiva/sw.js) carga el script.
+
+3
+Registrar PWA y botón de instalar
+index.html
+Agregá <link rel="manifest" href="manifest.json"> y <meta name="theme-color" content="#07130d"> en el <head>, registrá sw.js y sumá un botón Instalar que escuche beforeinstallprompt (y un aviso corto para iPhone con Compartir → Agregar a inicio).
+Verificación: En Chrome/Brave de Android o PC aparece el ícono/botón de instalar y la ventana abre sin barra de direcciones.
+
+4
+Probar en el celu y en Google TV
+GitHub Pages
+Esperá el deploy de pages build and deployment, abrí la URL en el celular e instalala; en Google TV, abrí la URL en el navegador que uses en la tele y guardala en favoritos/inicio (si el navegador de la TV no soporta PWA nativa, una app lanzador de URLs o un APK wrapper apuntando a tu GitHub Pages es el plan B).
+Verificación: El ícono Agenda Deportiva queda en el menú/inicio y abre directo en pantalla completa.
+
+1. manifest.json
+JSON
+
+Tree
+
+Código
+
+{
+
+Copy path
+name
+:
+"Agenda Deportiva"
+
+Copy path
+short_name
+:
+"Agenda"
+
+Copy path
+description
+:
+"Cartelera diaria de partidos y canales"
+
+Copy path
+start_url
+:
+"./"
+
+Copy path
+scope
+:
+"./"
+
+Copy path
+display
+:
+"standalone"
+
+Copy path
+background_color
+:
+"#07130d"
+
+Copy path
+theme_color
+:
+"#07130d"
+
+Copy path
+
+icons
+:
+[
+
+Copy path
+
+0
+:
+{
+
+Copy path
+src
+:
+"https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png"
+
+Copy path
+sizes
+:
+"72x72"
+
+Copy path
+type
+:
+"image/png"
+
+Copy path
+2. sw.js
+JavaScript
+const CACHE_NAME = "agenda-deportiva-v1";
+const ASSETS = ["./", "./index.html", "./manifest.json"];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
+  );
+  self.skipWaiting();
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    )
+  );
+  self.clients.claim();
+});
+
+self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.url.includes("agenda.json")) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, copy));
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+  event.respondWith(
+    caches.match(req).then((cached) => cached || fetch(req))
+  );
+});
+3. Snippet para pegar en index.html
+Dentro de <head>:
+
+HTML
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#07130d" />
+Botón (al lado de A- / A+) y script al final del <body>:
+
+HTML
+<button id="btn-instalar" type="button" hidden>Instalar</button>
+<script>
+  let deferredPrompt = null;
+  const btnInstalar = document.getElementById("btn-instalar");
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    btnInstalar.hidden = false;
+  });
+
+  btnInstalar.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    btnInstalar.hidden = true;
+  });
+</script>
+Nota sobre Google TV: Android TV / Google TV no siempre muestra el prompt automático de PWA en todos los navegadores; si el navegador de tu tele no deja fijarla como app, lo más simple es usar un lanzador de accesos web en la TV o dejarla marcada en favoritos.
+
+el indexs quedo asi, no me sale nada como para instalarlo. Ni en pc ni en ios ni android
+
+El problema es súper claro y fácil de arreglar: el botón <button id="btn-instalar"> y el <script> quedaron pegados adentro de la etiqueta <style> (que es solo para CSS). Por eso el navegador los ignora y nunca registra el Service Worker ni muestra el botón.   
+index (1).html
+
+Cómo arreglarlo en tu index.html
+Borrá el <button id="btn-instalar">...</button> y su <script>...</script> de adentro de <style>.   
+index (1).html
+
+Pegá el botón adentro del <header>, al lado del grupo A- / A+:
+
+HTML
+            <div class="flex items-center gap-2">
+                <button id="btn-instalar" type="button" hidden
+                    class="px-3.5 py-2 rounded-2xl text-sm sm:text-base font-black bg-[#1b3d2b] text-[#4ade80] border-2 border-[#22c55e] hover:bg-[#24523a] transition cursor-pointer">
+                    Instalar
+                </button>
+
+                <div class="flex items-center bg-[#0d2117] border-2 border-[#1b3d2b] rounded-2xl p-1 gap-1" role="group" aria-label="Tamaño de letra">
+                    ...
+                </div>
+            </div>
+Pegá el script justo antes del cierre de </body> (junto al otro <script>):
+
+HTML
+    <script>
+        let deferredPrompt = null;
+        const btnInstalar = document.getElementById("btn-instalar");
+
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js").catch(() => {});
+            });
+        }
+
+        window.addEventListener("beforeinstallprompt", (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            btnInstalar.hidden = false;
+        });
+
+        btnInstalar.addEventListener("click", async () => {
+            if (!deferredPrompt) return;
+            deferredPrompt.prompt();
+            await deferredPrompt.userChoice;
+            deferredPrompt = null;
+            btnInstalar.hidden = true;
+        });
+    </script>
+</body>
+Dos detalles clave para que funcione en todos lados
+En Android y PC (Chrome / Brave / Edge): una vez que subas el cambio y recargues (Ctrl + Shift + R), el botón Instalar va a aparecer solo cuando el navegador detecte que manifest.json y sw.js responden bien.
+
+En iOS (iPhone / iPad): Safari nunca dispara el evento beforeinstallprompt, así que el botón no aparece solo. En iPhone se instala a mano tocando el botón Compartir → Agregar a inicio.
+
+Guardás index.html, esperás a que termine pages build and deployment en GitHub y probalo de nuevo.
+
+podrias modificarlo vos con el index que te di, lo intente y no enncuentro lo que me decis :(
+
+Your HTML file is ready
+
+Icono de HTML
+index
+ HTML 
+Ya te dejé el index.html corregido y listo para subir directamente a tu repositorio en GitHub. Esto es lo que arreglé:
+
+Limpié <style>: saqué el botón Instalar y el <script> que habían quedado adentro por error.   
+index (1).html
+
+Ubiqué el botón Instalar en el encabezado: quedó prolijo al lado del selector A- / A+ y solo se muestra cuando el navegador permite instalarla.
+
+Moví el <script> al final del <body>: ahora registra correctamente sw.js y activa el evento beforeinstallprompt.
+
+Solo tenés que subir este index.html reemplazando el anterior en tu repo, esperar a que termine pages build and deployment en Actions, y recargar la página (Ctrl + Shift + R en PC) para probar la instalación en Android o PC. (En iPhone recordá que Safari no muestra el botón: se instala desde Compartir → Agregar a inicio).
+
+
+
+
+
+
+
+Gemini es una IA y puede cometer errores.
+
+Procesados y analizados en código
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
@@ -24,31 +1936,6 @@
         }
     </script>
     <style>
-        <button id="btn-instalar" type="button" hidden>Instalar</button>
-<script>
-  let deferredPrompt = null;
-  const btnInstalar = document.getElementById("btn-instalar");
-
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
-    });
-  }
-
-  window.addEventListener("beforeinstallprompt", (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
-    btnInstalar.hidden = false;
-  });
-
-  btnInstalar.addEventListener("click", async () => {
-    if (!deferredPrompt) return;
-    deferredPrompt.prompt();
-    await deferredPrompt.userChoice;
-    deferredPrompt = null;
-    btnInstalar.hidden = true;
-  });
-</script>
         /* Escalado de texto controlado por A- / A+ para TV y celular */
         :root {
             --ui-scale: 1;
@@ -118,27 +2005,34 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-emerald-400 selection:text-[#07130d]">
 
-    <!-- Header minimalista: Solo título y botones A- / A+ -->
+    <!-- Header minimalista: Solo título, botón Instalar y botones A- / A+ -->
     <header class="sticky top-0 z-30 bg-[#07130d]/95 backdrop-blur-md border-b border-[#1b3d2b]">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
             <h1 class="text-2xl sm:text-3xl font-black tracking-tight text-white">
                 Agenda <span class="text-[#4ade80]">Deportiva</span>
             </h1>
 
-            <div class="flex items-center bg-[#0d2117] border-2 border-[#1b3d2b] rounded-2xl p-1 gap-1" role="group" aria-label="Tamaño de letra">
-                <button id="btn-font-dec" type="button"
-                    class="px-3.5 py-2 rounded-xl text-base sm:text-lg font-black text-emerald-100 hover:bg-[#1b3d2b] active:bg-[#24523a] transition cursor-pointer"
-                    aria-label="Achicar letra">
-                    A-
+            <div class="flex items-center gap-2">
+                <button id="btn-instalar" type="button" hidden
+                    class="px-3.5 py-2 rounded-2xl text-sm sm:text-base font-black bg-[#1b3d2b] text-[#4ade80] border-2 border-[#22c55e] hover:bg-[#24523a] transition cursor-pointer">
+                    Instalar
                 </button>
-                <span id="font-scale-label" class="px-1.5 text-xs sm:text-sm font-bold text-emerald-300 select-none tabular-nums">
-                    100%
-                </span>
-                <button id="btn-font-inc" type="button"
-                    class="px-3.5 py-2 rounded-xl text-base sm:text-lg font-black bg-[#22c55e] text-[#05110a] hover:bg-[#4ade80] active:bg-[#16a34a] transition cursor-pointer"
-                    aria-label="Agrandar letra">
-                    A+
-                </button>
+
+                <div class="flex items-center bg-[#0d2117] border-2 border-[#1b3d2b] rounded-2xl p-1 gap-1" role="group" aria-label="Tamaño de letra">
+                    <button id="btn-font-dec" type="button"
+                        class="px-3.5 py-2 rounded-xl text-base sm:text-lg font-black text-emerald-100 hover:bg-[#1b3d2b] active:bg-[#24523a] transition cursor-pointer"
+                        aria-label="Achicar letra">
+                        A-
+                    </button>
+                    <span id="font-scale-label" class="px-1.5 text-xs sm:text-sm font-bold text-emerald-300 select-none tabular-nums">
+                        100%
+                    </span>
+                    <button id="btn-font-inc" type="button"
+                        class="px-3.5 py-2 rounded-xl text-base sm:text-lg font-black bg-[#22c55e] text-[#05110a] hover:bg-[#4ade80] active:bg-[#16a34a] transition cursor-pointer"
+                        aria-label="Agrandar letra">
+                        A+
+                    </button>
+                </div>
             </div>
         </div>
     </header>
@@ -491,5 +2385,33 @@
         // Inicializar
         window.addEventListener('DOMContentLoaded', loadAgenda);
     </script>
+
+    <!-- Registro de Service Worker y botón de instalación PWA -->
+    <script>
+        let deferredPrompt = null;
+        const btnInstalar = document.getElementById("btn-instalar");
+
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js").catch(() => {});
+            });
+        }
+
+        window.addEventListener("beforeinstallprompt", (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            btnInstalar.hidden = false;
+        });
+
+        btnInstalar.addEventListener("click", async () => {
+            if (!deferredPrompt) return;
+            deferredPrompt.prompt();
+            await deferredPrompt.userChoice;
+            deferredPrompt = null;
+            btnInstalar.hidden = true;
+        });
+    </script>
 </body>
 </html>
+index.html
+Mostrando index.html.
