@@ -29,3 +29,8 @@ jobs:
           git add agenda.json
           git commit -m "Agenda del día actualizada" || echo "Sin cambios"
           git push
+          
+- name: Descargar agenda del día
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: python actualizar.py
