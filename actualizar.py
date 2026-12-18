@@ -1,44 +1,31 @@
-
 import json
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-# ==========================================
-# 1. FILTROS: QUÉ NO QUERÉS QUE APAREZCA
-# ==========================================
-# Si el nombre del deporte, la liga o el partido contiene alguna de estas palabras, se oculta.
 DEPORTES_EXCLUIDOS = [
-    # "Basketball",
-    # "Tennis",
-    "Cricket",
-    "Rugby",
-    "Darts",
-    "Snooker",
-    "Golf",
-    "Ice Hockey",
-    "American Football",
-    "Baseball",
-    "Motorsport",
+    "cricket",
+    "rugby",
+    "darts",
+    "snooker",
+    "golf",
+    "ice hockey",
+    "american football",
+    "baseball",
+    "motorsport",
 ]
 
 PALABRAS_EXCLUIDAS = [
-    # Ejemplos: si querés sacar ligas juveniles, femenino, amistosos o alguna liga puntual:
-    "U19",
-    "U20",
-    "U21",
-    "Sub-20",
-    "Friendly",
-    "Reserve",
-    "Women",
-    "Youth",
-    # "MLS",
-    # "Saudi Pro League",
+    "u19",
+    "u20",
+    "u21",
+    "sub-20",
+    "friendly",
+    "reserve",
+    "women",
+    "youth",
 ]
 
-# ==========================================
-# 2. REGLAS FIJAS DE CANALES (ARGENTINA)
-# ==========================================
-# Como las APIs gratuitas no traen el canal local, asignamos por liga o deporte.
 REGLAS_CANALES = {
     "Argentinian Primera Division": ["TNT Sports", "ESPN Premium"],
     "Copa Argentina": ["TyC Sports"],
@@ -53,14 +40,12 @@ REGLAS_CANALES = {
     "NBA": ["ESPN 2", "Disney+", "NBA League Pass"],
 }
 
-# Si la liga no está en la lista de arriba, pone un genérico según el deporte
 CANALES_POR_DEPORTE = {
     "Soccer": ["ESPN", "Disney+"],
     "Basketball": ["ESPN 2", "Disney+"],
     "Tennis": ["ESPN 2", "Disney+"],
 }
 
-# Traducción de nombres de deportes al español
 TRADUCCION_DEPORTE = {
     "Soccer": "Fútbol",
     "Basketball": "Básquet",
@@ -69,8 +54,17 @@ TRADUCCION_DEPORTE = {
     "Handball": "Handball",
 }
 
-# Mapeo simple de liga/país para la bandera
-def obtener_pais(liga, deporte):
+LIGAS_RESPALDO_IDS = [
+    ("4422", "AR"),   # Liga Profesional Argentina
+    ("4328", "GB"),   # Premier League
+    ("4335", "ES"),   # La Liga
+    ("4332", "IT"),   # Serie A
+    ("4480", "INT"),  # Champions League
+    ("4387", "US"),   # NBA
+]
+
+
+def obtener_pais(liga, pais_default="INT"):
     liga_l = (liga or "").lower()
     if "argentin" in liga_l:
         return "AR"
@@ -90,34 +84,28 @@ def obtener_pais(liga, deporte):
         return "US"
     if "champions" in liga_l or "europa" in liga_l or "libertadores" in liga_l:
         return "INT"
-    return "INT"
+    return pais_default
 
 
 def esta_excluido(evento):
     deporte = (evento.get("strSport") or "").lower()
     liga = (evento.get("strLeague") or "").lower()
     titulo = (evento.get("strEvent") or "").lower()
-    texto_completo = f"{deporte} {liga} {titulo}"
-
-    if any(d.lower() in deporte for d in DEPORTES_EXCLUIDOS):
-        return True
-    if any(p.lower() in texto_completo for p in PALABRAS_EXCLUIDAS):
-        return True
-    return False
+    texto = f"{deporte} {liga} {titulo}"
+    return any(d in deporte for d in DEPORTES_EXCLUIDOS) or any(
+        p in texto for p in PALABRAS_EXCLUIDAS
+    )
 
 
 def obtener_hora_argentina(fecha_str, hora_str):
     if not fecha_str or not hora_str:
         return "00:00"
     try:
-        # TheSportsDB devuelve hora en UTC
         hora_limpia = hora_str[:5]
         dt_utc = datetime.strptime(f"{fecha_str} {hora_limpia}", "%Y-%m-%d %H:%M").replace(
             tzinfo=timezone.utc
         )
-        tz_ar = timezone(timedelta(hours=-3))
-        dt_ar = dt_utc.astimezone(tz_ar)
-        return dt_ar.strftime("%H:%M")
+        return dt_utc.astimezone(timezone(timedelta(hours=-3))).strftime("%H:%M")
     except Exception:
         return hora_str[:5]
 
@@ -131,47 +119,77 @@ def obtener_canales(liga, deporte):
     return CANALES_POR_DEPORTE.get(deporte, ["ESPN", "Disney+"])
 
 
+def fetch_json(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def normalizar_evento(ev, pais_fallback="INT"):
+    if esta_excluido(ev):
+        return None
+    deporte_en = ev.get("strSport") or ""
+    liga = ev.get("strLeague") or ""
+    titulo = (ev.get("strEvent") or "").strip()
+    if not titulo:
+        return None
+    return {
+        "hora": obtener_hora_argentina(ev.get("dateEvent"), ev.get("strTime")),
+        "pais": obtener_pais(liga, pais_fallback),
+        "deporte": TRADUCCION_DEPORTE.get(deporte_en, deporte_en),
+        "evento": titulo,
+        "canales": obtener_canales(liga, deporte_en),
+    }
+
+
 def main():
-    # Fecha de hoy en Argentina (UTC-3)
     tz_ar = timezone(timedelta(hours=-3))
     hoy = datetime.now(tz_ar).strftime("%Y-%m-%d")
-
-    # Consultamos TheSportsDB (key pública gratuita "3")
-    url = f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={hoy}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-
-    eventos_raw = data.get("events") or []
     agenda = []
 
-    for ev in eventos_raw:
-        if esta_excluido(ev):
-            continue
+    try:
+        data = fetch_json(f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={hoy}")
+        eventos_raw = data.get("events") or []
+        print(f"eventsday ({hoy}): {len(eventos_raw)} eventos crudos")
+        for ev in eventos_raw:
+            item = normalizar_evento(ev)
+            if item:
+                agenda.append(item)
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        print(f"Aviso en eventsday: {e}")
 
-        deporte_en = ev.get("strSport") or ""
-        liga = ev.get("strLeague") or ""
-        titulo = (ev.get("strEvent") or "").strip()
-        if not titulo:
-            continue
+    if not agenda:
+        print("Probando respaldo por ligas para el día de hoy...")
+        vistos = set()
+        for league_id, pais_fb in LIGAS_RESPALDO_IDS:
+            try:
+                data = fetch_json(
+                    f"https://www.thesportsdb.com/api/v1/json/3/eventsnextleague.php?id={league_id}"
+                )
+                for ev in data.get("events") or []:
+                    if ev.get("dateEvent") != hoy:
+                        continue
+                    item = normalizar_evento(ev, pais_fb)
+                    if item:
+                        clave = (item["hora"], item["evento"])
+                        if clave not in vistos:
+                            vistos.add(clave)
+                            agenda.append(item)
+            except Exception as e:
+                print(f"Liga {league_id} sin respuesta: {e}")
 
-        hora_ar = obtener_hora_argentina(ev.get("dateEvent"), ev.get("strTime"))
-        agenda.append({
-            "hora": hora_ar,
-            "pais": obtener_pais(liga, deporte_en),
-            "deporte": TRADUCCION_DEPORTE.get(deporte_en, deporte_en),
-            "evento": titulo,
-            "canales": obtener_canales(liga, deporte_en),
-        })
-
-    # Ordenar por hora de inicio
     agenda.sort(key=lambda x: x["hora"])
 
     with open("agenda.json", "w", encoding="utf-8") as f:
         json.dump(agenda, f, ensure_ascii=False, indent=2)
 
-    print(f"Listo: se guardaron {len(agenda)} eventos en agenda.json para el {hoy}.")
+    print(f"Guardados {len(agenda)} eventos en agenda.json para {hoy}.")
 
 
 if __name__ == "__main__":
