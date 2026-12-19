@@ -137,6 +137,15 @@
 
     <!-- Lista única vertical ordenada por horario -->
     <main class="flex-1 w-full max-w-4xl mx-auto px-3 sm:px-6 py-3 sm:py-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5 px-1">
+            <p id="agenda-date-badge" class="text-xs sm:text-sm font-bold text-emerald-300/90">
+                Cargando fecha...
+            </p>
+            <button id="btn-toggle-finished" type="button"
+                class="text-xs font-bold px-3 py-1.5 rounded-full border border-[#1b3d2b] bg-[#0d2117] text-emerald-200 hover:bg-[#143022] transition cursor-pointer">
+                Ocultar +3h: ON
+            </button>
+        </div>
         <div id="schedule-list" class="bg-[#0d2117] border border-[#1b3d2b] rounded-2xl overflow-hidden divide-y divide-[#1b3d2b] shadow-2xl">
             <!-- Filas generadas dinámicamente por JavaScript -->
         </div>
@@ -231,6 +240,48 @@
         const FILTER_STORAGE_KEY = 'agenda_deportiva_sport_filter';
         let allEvents = [];
         let activeSport = localStorage.getItem(FILTER_STORAGE_KEY) || 'Todos';
+        let hideFinishedAfter3h = true;
+
+        function parseHoraToMinutes(horaStr) {
+            if (!horaStr || !horaStr.includes(':')) return null;
+            const [h, m] = horaStr.split(':').map(Number);
+            if (Number.isNaN(h) || Number.isNaN(m)) return null;
+            return h * 60 + m;
+        }
+
+        function getNowMinutesAR() {
+            const parts = new Intl.DateTimeFormat('en-CA', {
+                timeZone: 'America/Argentina/Buenos_Aires',
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: false
+            }).formatToParts(new Date());
+            const h = Number(parts.find(p => p.type === 'hour')?.value ?? 0);
+            const m = Number(parts.find(p => p.type === 'minute')?.value ?? 0);
+            return h * 60 + m;
+        }
+
+        function getEventStatus(horaStr) {
+            const start = parseHoraToMinutes(horaStr);
+            if (start === null) return { status: 'upcoming', expired3h: false };
+
+            const now = getNowMinutesAR();
+            let diff = now - start;
+            if (diff < -720) diff += 1440;
+            if (diff > 720) diff -= 1440;
+
+            const isLive = diff >= 0 && diff <= 135;
+            const expired3h = diff > 180;
+
+            return { status: isLive ? 'live' : (diff > 135 ? 'finished' : 'upcoming'), expired3h };
+        }
+
+        function formatDateBadge(dateStr) {
+            const opts = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Argentina/Buenos_Aires' };
+            const baseDate = dateStr ? new Date(`${dateStr}T12:00:00-03:00`) : new Date();
+            const formatted = new Intl.DateTimeFormat('es-AR', opts).format(baseDate);
+            return `Agenda del ${formatted.charAt(0).toUpperCase() + formatted.slice(1)}`;
+        }
 
         function getChannelStyle(channelName) {
             const name = channelName.toLowerCase();
@@ -285,9 +336,14 @@
         }
 
         function applyFilter() {
-            const filtered = activeSport === 'Todos'
+            const bySport = activeSport === 'Todos'
                 ? allEvents
                 : allEvents.filter(item => item.deporte === activeSport);
+
+            const filtered = hideFinishedAfter3h
+                ? bySport.filter(item => !getEventStatus(item.hora).expired3h)
+                : bySport;
+
             renderList(filtered);
         }
 
@@ -307,6 +363,12 @@
                 const code = flags[rawCode] ? rawCode : 'INT';
                 const countryLabel = countryNames[code] || rawCode;
                 const channels = Array.isArray(item.canales) ? item.canales : [];
+                const { status } = getEventStatus(item.hora);
+                const liveBadge = status === 'live'
+                    ? `<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-[11px] font-black uppercase bg-red-600 text-white animate-pulse shrink-0">
+                           <span class="w-1.5 h-1.5 rounded-full bg-white"></span>EN VIVO
+                       </span>`
+                    : '';
 
                 return `
                     <div class="accordion-item" data-open="false" id="match-${idx}">
@@ -317,9 +379,11 @@
                             aria-controls="channels-${idx}"
                             onclick="toggleRow(${idx}, this)"
                         >
+                            <!-- Hora en verde brillante -->
                             <span class="schedule-time text-lg sm:text-2xl font-black text-[#4ade80] tabular-nums w-16 sm:w-20 shrink-0">
                                 ${item.hora}
                             </span>
+                            ${liveBadge}
                             <span class="flex items-center shrink-0" title="${countryLabel}">
                                 ${flags[code] || ''}
                             </span>
@@ -364,12 +428,16 @@
 
         async function loadAgenda() {
             const noteEl = document.getElementById('data-source-note');
+            const dateEl = document.getElementById('agenda-date-badge');
             try {
                 const response = await fetch('agenda.json', { cache: 'no-store' });
                 if (!response.ok) throw new Error('agenda.json no disponible');
                 const data = await response.json();
-                if (Array.isArray(data) && data.length > 0) {
-                    allEvents = data;
+                const events = Array.isArray(data) ? data : (Array.isArray(data?.eventos) ? data.eventos : []);
+                const fechaAgenda = !Array.isArray(data) && data?.fecha ? data.fecha : null;
+                if (events.length > 0) {
+                    allEvents = events;
+                    dateEl.textContent = formatDateBadge(fechaAgenda);
                     noteEl.textContent = 'Mostrando datos en vivo desde agenda.json';
                     renderFilters();
                     applyFilter();
@@ -379,6 +447,7 @@
                 console.info('Usando datos de ejemplo (agenda.json no encontrado).');
             }
             allEvents = sampleAgenda;
+            dateEl.textContent = `${formatDateBadge(null)} (ejemplo)`;
             noteEl.textContent = 'Vista previa: mostrando datos de ejemplo';
             renderFilters();
             applyFilter();
@@ -393,8 +462,18 @@
 
         document.getElementById('btn-font-inc').addEventListener('click', () => updateFontScale(uiScale + 0.1));
         document.getElementById('btn-font-dec').addEventListener('click', () => updateFontScale(uiScale - 0.1));
+        document.getElementById('btn-toggle-finished').addEventListener('click', (e) => {
+            hideFinishedAfter3h = !hideFinishedAfter3h;
+            e.currentTarget.textContent = `Ocultar +3h: ${hideFinishedAfter3h ? 'ON' : 'OFF'}`;
+            applyFilter();
+        });
 
-        window.addEventListener('DOMContentLoaded', loadAgenda);
+        window.addEventListener('DOMContentLoaded', () => {
+            loadAgenda();
+            setInterval(() => {
+                if (allEvents.length > 0) applyFilter();
+            }, 60000);
+        });
     </script>
 
     <!-- Registro de Service Worker y botón de instalación PWA -->
