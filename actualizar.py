@@ -113,8 +113,12 @@ def main():
         })
 
     agenda.sort(key=lambda x: x["hora"])
+    payload = {
+        "fecha": hoy,
+        "eventos": agenda,
+    }
     with open("agenda.json", "w", encoding="utf-8") as f:
-        json.dump(agenda, f, ensure_ascii=False, indent=2)
+        json.dump(payload, f, ensure_ascii=False, indent=2)
 
     print(f"Guardados {len(agenda)} eventos filtrados en agenda.json.")
 
