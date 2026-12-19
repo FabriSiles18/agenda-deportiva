@@ -17,6 +17,35 @@ PALABRAS_EXCLUIDAS = [
 # Si querés priorizar/filtrar solo ciertos países o ligas, podés dejar esta lista vacía []
 # para que entre todo, o agregar nombres en minúscula (ej: "argentina", "spain", "england", "italy", "brazil")
 SOLO_PAISES = ["argentina", "spain", "england", "italy", "germany", "france", "brazil", "world", "usa"]
+LIGAS_PERMITIDAS = [
+    "liga profesional",
+    "copa de la liga",
+    "primera nacional",
+    "copa argentina",
+    "copa libertadores",
+    "copa sudamericana",
+    "recopa sudamericana",
+    "uefa champions league",
+    "uefa europa league",
+    "uefa conference league",
+    "premier league",
+    "fa cup",
+    "efl cup",
+    "la liga",
+    "copa del rey",
+    "serie a",
+    "coppa italia",
+    "bundesliga",
+    "dfb pokal",
+    "ligue 1",
+    "coupe de france",
+    "serie a" if False else "brasileirao",
+    "copa do brasil",
+    "major league soccer",
+    "world cup",
+    "copa america",
+    "euro championship",
+]
 
 REGLAS_CANALES = {
     "liga profesional": ["TNT Sports", "ESPN Premium"],
@@ -81,6 +110,10 @@ def main():
         liga_info = p.get("league") or {}
         liga_nombre = liga_info.get("name") or ""
         pais_nombre = liga_info.get("country") or "World"
+        liga_l = liga_nombre.lower()
+        
+        if LIGAS_PERMITIDAS and not any(l in liga_l for l in LIGAS_PERMITIDAS):
+            continue
 
         if SOLO_PAISES and pais_nombre.lower() not in SOLO_PAISES:
             continue
