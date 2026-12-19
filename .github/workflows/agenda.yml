@@ -2,7 +2,9 @@ name: Actualizar Agenda Deportiva
 
 on:
   schedule:
-    - cron: '0 10 * * *' # 07:00 AM hora Argentina (UTC-3)
+    - cron: '30 4 * * *'  # 01:30 AM hora Argentina (UTC-3)
+    - cron: '0 10 * * *'   # 07:00 AM hora Argentina (UTC-3)
+    - cron: '0 16 * * *'   # 13:00 PM hora Argentina (UTC-3)
   workflow_dispatch:
 
 permissions:
@@ -30,5 +32,4 @@ jobs:
           git config --local user.name "GitHub Action"
           git add agenda.json
           git commit -m "Agenda del día actualizada" || echo "Sin cambios"
-          git push 
-
+          git push
