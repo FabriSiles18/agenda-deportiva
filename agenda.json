@@ -1,334 +1,1453 @@
-[
-  {
-    "hora": "09:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "Friendlies Clubs: ABC vs Retrô",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "10:00",
-    "pais": "GB",
-    "deporte": "Fútbol",
-    "evento": "U18 Premier League - North: Sunderland U18 vs Derby County U18",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "13:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "CAF Champions League: Pyramids FC vs Al Hilal Omdurman",
-    "canales": [
-      "ESPN",
-      "Fox Sports",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "13:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "UAE-Qatar - Super Cup: Al Ain vs Al Sadd",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "13:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "Friendlies Clubs: Guingamp vs Caen",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:00",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Nice vs Toulouse",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:00",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Nimes vs Cannes",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:00",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Reims vs Rouen",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:30",
-    "pais": "IT",
-    "deporte": "Fútbol",
-    "evento": "Serie A: Frosinone vs Lazio",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:30",
-    "pais": "DE",
-    "deporte": "Fútbol",
-    "evento": "2. Bundesliga: Energie Cottbus vs Holstein Kiel",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:30",
-    "pais": "DE",
-    "deporte": "Fútbol",
-    "evento": "2. Bundesliga: 1. FC Nürnberg vs VfL Osnabrück",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "14:30",
-    "pais": "DE",
-    "deporte": "Fútbol",
-    "evento": "Frauen Bundesliga: Eintracht Frankfurt W vs SC Freiburg W",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "15:00",
-    "pais": "ES",
-    "deporte": "Fútbol",
-    "evento": "Primera División RFEF - Group 2: Atlético Madrid II vs Algeciras",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "15:00",
-    "pais": "DE",
-    "deporte": "Fútbol",
-    "evento": "3. Liga: FC Viktoria Köln vs Waldhof Mannheim",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "15:30",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "Friendlies Clubs: Caxias vs Camboriú",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "CAF Champions League: ES Tunis vs Petro de Luanda",
-    "canales": [
-      "ESPN",
-      "Fox Sports",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "CAF Confederation Cup: CR Belouizdad vs Maniema Union",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:30",
-    "pais": "ES",
-    "deporte": "Fútbol",
-    "evento": "Primera División RFEF - Group 1: UD Logroñés vs Real Unión",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:30",
-    "pais": "DE",
-    "deporte": "Fútbol",
-    "evento": "Bundesliga: Bayern München vs Werder Bremen",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:30",
-    "pais": "IT",
-    "deporte": "Fútbol",
-    "evento": "Serie B: Hellas Verona vs Cremonese",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "IT",
-    "deporte": "Fútbol",
-    "evento": "Serie A: Lecce vs Inter",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "GB",
-    "deporte": "Fútbol",
-    "evento": "League One: Cambridge United vs Stevenage",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Bayonne vs Angers",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Clermont Foot vs RED Star FC 93",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Oberlauterbach vs Strasbourg",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Stade Bordelais vs Lorient",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "16:45",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Versailles vs Nantes",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "17:00",
-    "pais": "GB",
-    "deporte": "Fútbol",
-    "evento": "Championship: West Brom vs Sheffield Utd",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "17:00",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Feminine Division 1: Marseille W vs Montpellier W",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "17:00",
-    "pais": "FR",
-    "deporte": "Fútbol",
-    "evento": "Coupe de France: Pontarlier vs Saint Etienne",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "17:15",
-    "pais": "ES",
-    "deporte": "Fútbol",
-    "evento": "Primera División RFEF - Group 2: Ibiza vs Real Murcia",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "18:00",
-    "pais": "INT",
-    "deporte": "Fútbol",
-    "evento": "Friendlies Clubs: Club Queretaro vs Puebla",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  },
-  {
-    "hora": "23:00",
-    "pais": "US",
-    "deporte": "Fútbol",
-    "evento": "Major League Soccer: Vancouver Whitecaps vs New England Revolution",
-    "canales": [
-      "ESPN",
-      "Disney+"
-    ]
-  }
-]
+{
+  "fecha": "2026-12-19",
+  "eventos": [
+    {
+      "hora": "08:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Deportivo Alavés II vs Amorebieta",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 3: Ucam Murcia vs Deportiva Minera",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Frauen Bundesliga: FC Koln W vs Stuttgart W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Fulham U18 vs Arsenal U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Norwich City U18 vs Birmingham City U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Reading U18 vs AFC Bournemouth U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Tottenham Hotspur U18 vs Chelsea U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: West Ham United U18 vs Brighton U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Blackburn Rovers U18 vs Stoke City U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 4: Puente Genil vs Sanluqueño",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "08:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Brentford U18 vs Crystal Palace U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 1: Ponferradina vs Athletic Club II",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 4: Tamaraceite vs Las Palmas II",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Bundesliga: Karlsruher SC vs Dynamo Dresden",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Bundesliga: FC St. Pauli vs Hertha BSC",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Bundesliga: VfL Wolfsburg vs Arminia Bielefeld",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: Southampton U18 vs Aston Villa U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - South: West Bromwich Albion U18 vs Ipswich Town U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Manchester United U18 vs Leicester City U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Wolves U18 vs Manchester City U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Les Ulis vs St Ouen l'Aumône",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:15",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Lahti vs Kooteepee",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Brentford vs Newcastle",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Birmingham vs West Ham",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Bristol City vs Cardiff",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Millwall vs Charlton",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Swansea vs Preston",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Watford vs Bolton",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Barnsley vs Huddersfield",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Sheffield Wednesday vs Luton",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Middlesbrough U18 vs Everton U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:45",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "FA WSL: Brighton W vs Chelsea W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:45",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "FA WSL: Aston Villa W vs London City Lionesses W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División: Sabadell vs Las Palmas",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Sevilla vs Racing Santander",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: MSV Duisburg vs Alemannia Aachen",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: Hansa Rostock vs Preußen Münster",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: Hoffenheim II vs SV Wehen",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: SSV Jahn Regensburg vs Fortuna Köln",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: Würzburger Kickers vs SG Sonnenhof Grossaspach",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Frauen Bundesliga: Nürnberg W vs Werder Bremen W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Liverpool U18 vs Newcastle United U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Confederation Cup: Red Arrows vs Singida Black Stars",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: JIPPO vs MP",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "U18 Premier League - North: Nottingham Forest U18 vs Leeds United U18",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: Sassuolo vs Parma",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Benevento vs Pisa",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Carrarese vs Avellino",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Juve Stabia vs Mantova",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Vicenza Virtus vs Sudtirol",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Padova vs Cesena",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: Bayer Leverkusen vs Eintracht Frankfurt",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: FC Augsburg vs SC Paderborn 07",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: SV Elversberg vs Hamburger SV",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: FSV Mainz 05 vs 1. FC Köln",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Chambly Thelle FC vs Epinal",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Limonest vs Annecy",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: St-Pryvé St-Hilaire vs Orleans",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Montpellier vs La Tamponnaise",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Thaon vs Quevilly",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:45",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Llanera vs Eibar II",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Bournemouth vs Coventry",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Leeds vs Fulham",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Manchester City vs Hull City",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Burnley vs Stoke City",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Derby vs Lincoln",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Middlesbrough vs Portsmouth",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Norwich vs Wolves",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Southampton vs Blackburn",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Championship: Wrexham vs QPR",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: AFC Wimbledon vs Oxford United",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Blackpool vs Burton Albion",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Bromley vs Bradford",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Leyton Orient vs Notts County",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Plymouth vs Mansfield Town",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Reading vs Leicester",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Stockport County vs Milton Keynes Dons",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Wigan vs Peterborough",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "League One: Wycombe vs Doncaster",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Real Oviedo II vs Ourense CF",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 2: Ebro vs Barbastro",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 2: Girona II vs Reddis",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 4: Real Betis II vs Sevilla Atletico",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:15",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División: AD Ceuta FC vs Eibar",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:15",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Valencia vs Espanyol",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 2: Alcorcon vs Rayo Majadahonda",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 2: Zaragoza vs Hércules",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Atlético Astorga vs Gimnástica Torrelavega",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "3. Liga: SV Meppen vs FC Ingolstadt 04",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Coruxo vs Basconia",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Gernika vs Compostela",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 3: Elche II vs La Nucía",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 5: SS Reyes vs Guadalajara",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Champions League: Club Africain vs MC Alger",
+      "canales": [
+        "ESPN",
+        "Fox Sports",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Champions League: Zamalek SC vs Young Africans",
+      "canales": [
+        "ESPN",
+        "Fox Sports",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Confederation Cup: Durban City vs Al Ahli Tripoli",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Confederation Cup: 1º de Agosto vs ASC Kara",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "UAE-Qatar - Super Cup: Al-Rayyan SC vs Al Wahda FC",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: EsPa vs RiPS",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:15",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Empoli vs Sampdoria",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 3: Yeclano vs Lorca Deportiva",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: AC Milan vs Como",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 1: Sestao River vs Portugalete",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 5: Real Madrid III vs Calvo Sotelo",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Feminine Division 1: Strasbourg W vs Paris Saint Germain W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Feminine Division 1: Le Havre W vs Toulouse W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Feminine Division 1: Nantes W vs Saint-Malo W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Feminine Division 1: Lens W vs Paris FC W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Châteaubriant vs Stade Brestois 29",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Union Cosnoise vs Auxerre",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Lannion vs Le Mans",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Racing Colombes 92 vs Le Havre",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Saint Paul en Jarez vs Estac Troyes",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Liverpool vs Tottenham",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División: Burgos vs Girona",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División: Real Sociedad II vs Cordoba",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Osasuna vs Villarreal",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: RB Leipzig vs Borussia Dortmund",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:45",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 1: Cacereño vs CD Coria",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:45",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 1: Cultural Leonesa vs Real Avilés",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:45",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 1: UD Ourense vs Deportivo La Coruña II",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:45",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 2: Real Jaén vs Juventud Torremolinos",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 2: Espanyol II vs Manresa",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 2: Terrassa vs Utebo",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División RFEF - Group 5: Conquense vs Atlético Tordesillas",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Gama vs Uniao Trabalhadores",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:15",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Penedense vs CRB",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:30",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie B: Ascoli vs Modena",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "15:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Botafogo PB vs Atlético PE",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Champions League: Renaissance Berkane vs Simba",
+      "canales": [
+        "ESPN",
+        "Fox Sports",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Champions League: Maghreb Fès vs Horoya",
+      "canales": [
+        "ESPN",
+        "Fox Sports",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "CAF Confederation Cup: FAR Rabat vs Azam",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Bundesliga: VfL Bochum vs 1. FC Magdeburg",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:45",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: AS Roma vs Juventus",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Segunda División: Almeria vs Valladolid",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Barcelona vs Real Sociedad",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "Primera División RFEF - Group 1: Lugo vs Barakaldo",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Feminine Division 1: Lyon W vs FC Fleury 91 W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Saint-Pierre Milizac vs Paris Saint Germain",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: ASA vs Acadêmica Vitória",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:30",
+      "pais": "AR",
+      "deporte": "Fútbol",
+      "evento": "Primera Nacional: Deportivo Madryn vs Colon Santa Fe",
+      "canales": [
+        "TyC Sports",
+        "TyC Sports Play"
+      ]
+    },
+    {
+      "hora": "18:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Cruz Azul vs Necaxa",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "18:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Friendlies Clubs: Democrata SL vs America Mineiro",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "19:30",
+      "pais": "AR",
+      "deporte": "Fútbol",
+      "evento": "Trofeo de Campeones de la Superliga: River Plate vs Belgrano Cordoba",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    }
+  ]
+}
