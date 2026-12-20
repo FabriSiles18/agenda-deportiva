@@ -1,71 +1,11 @@
 {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "eventos": [
     {
-      "hora": "08:00",
+      "hora": "07:00",
       "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Frauen Bundesliga: FC Koln W vs Stuttgart W",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Fulham U18 vs Arsenal U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Norwich City U18 vs Birmingham City U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Reading U18 vs AFC Bournemouth U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Tottenham Hotspur U18 vs Chelsea U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: West Ham United U18 vs Brighton U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Blackburn Rovers U18 vs Stoke City U18",
+      "evento": "2. Frauen Bundesliga: Hoffenheim II W vs Meppen W",
       "canales": [
         "ESPN",
         "Disney+"
@@ -73,89 +13,9 @@
     },
     {
       "hora": "08:30",
-      "pais": "GB",
+      "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Brentford U18 vs Crystal Palace U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "2. Bundesliga: Karlsruher SC vs Dynamo Dresden",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "2. Bundesliga: FC St. Pauli vs Hertha BSC",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "2. Bundesliga: VfL Wolfsburg vs Arminia Bielefeld",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: Southampton U18 vs Aston Villa U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - South: West Bromwich Albion U18 vs Ipswich Town U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Manchester United U18 vs Leicester City U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Wolves U18 vs Manchester City U18",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Les Ulis vs St Ouen l'Aumône",
+      "evento": "Serie A: Fiorentina vs Bologna",
       "canales": [
         "ESPN",
         "Disney+"
@@ -163,9 +23,9 @@
     },
     {
       "hora": "09:30",
-      "pais": "GB",
+      "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Premier League: Brentford vs Newcastle",
+      "evento": "2. Bundesliga: SV Darmstadt 98 vs SpVgg Greuther Fürth",
       "canales": [
         "ESPN",
         "Disney+"
@@ -173,9 +33,19 @@
     },
     {
       "hora": "09:30",
-      "pais": "GB",
+      "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Middlesbrough U18 vs Everton U18",
+      "evento": "2. Bundesliga: Hannover 96 vs 1. FC Kaiserslautern",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Bundesliga: 1. FC Heidenheim vs Eintracht Braunschweig",
       "canales": [
         "ESPN",
         "Disney+"
@@ -185,7 +55,7 @@
       "hora": "10:00",
       "pais": "ES",
       "deporte": "Fútbol",
-      "evento": "La Liga: Sevilla vs Racing Santander",
+      "evento": "La Liga: Rayo Vallecano vs Malaga",
       "canales": [
         "DSports",
         "ESPN",
@@ -196,7 +66,7 @@
       "hora": "10:00",
       "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Frauen Bundesliga: Nürnberg W vs Werder Bremen W",
+      "evento": "Frauen Bundesliga: RB Leipzig W vs 1899 Hoffenheim W",
       "canales": [
         "ESPN",
         "Disney+"
@@ -204,19 +74,109 @@
     },
     {
       "hora": "10:00",
-      "pais": "GB",
+      "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Liverpool U18 vs Newcastle United U18",
+      "evento": "2. Frauen Bundesliga: Andernach W vs SC Sand W",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "10:30",
-      "pais": "GB",
+      "hora": "10:00",
+      "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "U18 Premier League - North: Nottingham Forest U18 vs Leeds United U18",
+      "evento": "2. Frauen Bundesliga: Borussia Monchengladbach W vs Turbine Potsdam W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Frauen Bundesliga: Bochum W vs Viktoria Berlin W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Frauen Bundesliga: Ingolstadt W vs Eintracht Frankfurt II W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Frauen Bundesliga: SGS Essen W vs Carl Zeiss Jena  W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "2. Frauen Bundesliga: FC Koln II W vs Hertha Berlin W",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:45",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Lyon vs Nancy",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:45",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Paris FC vs Sochaux",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:45",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Sablé vs Rennes",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:45",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Castanet vs Marseille",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:45",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Valenciennes vs Lille",
       "canales": [
         "ESPN",
         "Disney+"
@@ -226,7 +186,47 @@
       "hora": "11:00",
       "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Serie A: Sassuolo vs Parma",
+      "evento": "Serie A: Torino vs Cagliari",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: Venezia vs Monza",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Brighton vs Ipswich",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Nottingham Forest vs Everton",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Sunderland vs Crystal Palace",
       "canales": [
         "ESPN",
         "Disney+"
@@ -236,87 +236,7 @@
       "hora": "11:30",
       "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Bundesliga: Bayer Leverkusen vs Eintracht Frankfurt",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "Bundesliga: FC Augsburg vs SC Paderborn 07",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "Bundesliga: SV Elversberg vs Hamburger SV",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "DE",
-      "deporte": "Fútbol",
-      "evento": "Bundesliga: FSV Mainz 05 vs 1. FC Köln",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Chambly Thelle FC vs Epinal",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Limonest vs Annecy",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: St-Pryvé St-Hilaire vs Orleans",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Montpellier vs La Tamponnaise",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Thaon vs Quevilly",
+      "evento": "Bundesliga: SC Freiburg vs VfB Stuttgart",
       "canales": [
         "ESPN",
         "Disney+"
@@ -324,29 +244,9 @@
     },
     {
       "hora": "12:00",
-      "pais": "GB",
+      "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Premier League: Bournemouth vs Coventry",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Leeds vs Fulham",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Manchester City vs Hull City",
+      "evento": "Frauen Bundesliga: Hamburger SV W vs Bayern Munich W",
       "canales": [
         "ESPN",
         "Disney+"
@@ -356,9 +256,79 @@
       "hora": "12:15",
       "pais": "ES",
       "deporte": "Fútbol",
-      "evento": "La Liga: Valencia vs Espanyol",
+      "evento": "La Liga: Celta Vigo vs Atletico Madrid",
       "canales": [
         "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Arsenal vs Manchester United",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "DE",
+      "deporte": "Fútbol",
+      "evento": "Bundesliga: Union Berlin vs 1899 Hoffenheim",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Bressuire vs Anglet Genets",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Fleury 91 vs Concarneau",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Marseille Endoume vs Bourg-en-bresse 01",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Riviera vs Monaco",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Coupe de France: Saint-Omer vs Racing Besançon",
+      "canales": [
         "ESPN",
         "Disney+"
       ]
@@ -367,67 +337,7 @@
       "hora": "14:00",
       "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Serie A: AC Milan vs Como",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Châteaubriant vs Stade Brestois 29",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Union Cosnoise vs Auxerre",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Lannion vs Le Mans",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Racing Colombes 92 vs Le Havre",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "FR",
-      "deporte": "Fútbol",
-      "evento": "Coupe de France: Saint Paul en Jarez vs Estac Troyes",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:30",
-      "pais": "GB",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Liverpool vs Tottenham",
+      "evento": "Serie A: Genoa vs Udinese",
       "canales": [
         "ESPN",
         "Disney+"
@@ -437,7 +347,18 @@
       "hora": "14:30",
       "pais": "ES",
       "deporte": "Fútbol",
-      "evento": "La Liga: Osasuna vs Villarreal",
+      "evento": "La Liga: Alaves vs Elche",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Getafe vs Levante",
       "canales": [
         "DSports",
         "ESPN",
@@ -448,17 +369,17 @@
       "hora": "14:30",
       "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "Bundesliga: RB Leipzig vs Borussia Dortmund",
+      "evento": "Frauen Bundesliga: Mainz 05 W vs Bayer Leverkusen W",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "16:30",
+      "hora": "15:30",
       "pais": "DE",
       "deporte": "Fútbol",
-      "evento": "2. Bundesliga: VfL Bochum vs 1. FC Magdeburg",
+      "evento": "Bundesliga: FC Schalke 04 vs Borussia Mönchengladbach",
       "canales": [
         "ESPN",
         "Disney+"
@@ -468,7 +389,7 @@
       "hora": "16:45",
       "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Serie A: AS Roma vs Juventus",
+      "evento": "Serie A: Atalanta vs Napoli",
       "canales": [
         "ESPN",
         "Disney+"
@@ -478,7 +399,7 @@
       "hora": "17:00",
       "pais": "ES",
       "deporte": "Fútbol",
-      "evento": "La Liga: Barcelona vs Real Sociedad",
+      "evento": "La Liga: Deportivo La Coruna vs Real Madrid",
       "canales": [
         "DSports",
         "ESPN",
@@ -489,20 +410,10 @@
       "hora": "17:00",
       "pais": "FR",
       "deporte": "Fútbol",
-      "evento": "Coupe de France: Saint-Pierre Milizac vs Paris Saint Germain",
+      "evento": "Coupe de France: Lens vs Reipertswiller",
       "canales": [
         "ESPN",
         "Disney+"
-      ]
-    },
-    {
-      "hora": "17:30",
-      "pais": "AR",
-      "deporte": "Fútbol",
-      "evento": "Primera Nacional: Deportivo Madryn vs Colon Santa Fe",
-      "canales": [
-        "TyC Sports",
-        "TyC Sports Play"
       ]
     }
   ]
