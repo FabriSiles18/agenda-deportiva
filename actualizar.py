@@ -101,7 +101,20 @@ def main():
 
     with urllib.request.urlopen(req, timeout=25) as resp:
         data = json.loads(resp.read().decode("utf-8"))
+        print("API errors/results:", data.get("errors"), data.get("results"))
 
+    agenda.sort(key=lambda x: x["hora"])
+    if not agenda:
+        print("Aviso: no se guardaron eventos; se conserva agenda.json anterior.")
+        return
+
+    payload = {
+        "fecha": hoy,
+        "eventos": agenda,
+    }
+    with open("agenda.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    
     partidos = data.get("response") or []
     print(f"API-Football devolvió {len(partidos)} partidos en total para {hoy}.")
 
