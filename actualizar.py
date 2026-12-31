@@ -42,6 +42,7 @@ PALABRAS_EXCLUIDAS_EXTRA = [
     "primera c", "primera d", "promocional", "regional", "segunda",
 ]
 
+PALABRAS_EXCLUIDAS = PALABRAS_EXCLUIDAS_EXTRA
 
 def es_partido_relevante(pais: str, liga: str, local: str, visitante: str) -> bool:
     texto = f"{pais} {liga} {local} {visitante}".lower()
