@@ -3,60 +3,10 @@
   "fuente": "api_football",
   "eventos": [
     {
-      "hora": "05:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "A-League: Central Coast Mariners vs Melbourne City",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
       "hora": "08:00",
       "pais": "INT",
       "deporte": "Fútbol",
       "evento": "Premier League: Damascus Al-Ahli vs Hottin",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Taça de Portugal: Felgueiras 1932 vs Estrela",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:15",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Iraqi League: Al Karkh vs Zakho",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "08:15",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Iraqi League: Duhok vs Al Kahrabaa",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "League: Doqarah vs Al Ramtha",
       "canales": [
         "ESPN",
         "Disney+"
@@ -93,90 +43,10 @@
       ]
     },
     {
-      "hora": "09:30",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Second League: Team vs Dayrout",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:40",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Division 1: Damac vs Al Jabalain",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:45",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Professional League: Sur vs Dhofar",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Ligi kuu Bara: Polisi Tanzania vs Simba",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Ligi kuu Bara: Coastal Union vs Mbeya City",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "National Soccer League: Bugesera vs APR",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
       "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
       "evento": "Premier League: Al Sadaqa vs Al Jadida",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Cup: Pyramids FC vs National Bank of Egypt",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Cup: Zamalek SC vs Enppi",
       "canales": [
         "ESPN",
         "Disney+"
@@ -203,26 +73,6 @@
       ]
     },
     {
-      "hora": "10:10",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Pro League: Al-Ettifaq vs Al-Fayha",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:30",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Iraqi League: Gharraf vs Al-Karma",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
       "hora": "10:30",
       "pais": "INT",
       "deporte": "Fútbol",
@@ -237,88 +87,6 @@
       "pais": "INT",
       "deporte": "Fútbol",
       "evento": "Premier League: Ammanford AFC vs Trefelin",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "11:30",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Liga Alef: FC Jerusalem vs Shimshon Tel Aviv",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Championship: Ards vs Ballinamallard United",
-      "canales": [
-        "ESPN",
-        "Fox Sports",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Championship: Strabane Athletic vs Warrenpoint Town",
-      "canales": [
-        "ESPN",
-        "Fox Sports",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Friendlies Clubs: Atletico San Luis vs Correcaminos Uat",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Friendlies Clubs: Club Queretaro vs Necaxa",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Friendlies Clubs: Atlante FC vs Puebla",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:10",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Pro League: Al Kholood vs Al-Hazm",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "12:20",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Professional League: Sohar vs Saham",
       "canales": [
         "ESPN",
         "Disney+"
@@ -348,46 +116,6 @@
       "hora": "13:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Liga Alef: Hapoel Tirat HaCarmel vs Hapoel Migdal HaEmek",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "13:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Liga Alef: Dimona vs Maccabi Ashdod",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "13:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Liga Alef: Hapoel Herzliya vs Kfar Saba 1928",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "13:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Iraqi League: Naft Maysan vs Karbala",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "13:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
       "evento": "Premier League: Al Hilal vs Al Ahli Benghazi",
       "canales": [
         "ESPN",
@@ -405,50 +133,10 @@
       ]
     },
     {
-      "hora": "13:15",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Liga Alef: Ironi Beit Shemesh vs Hapoel Marmorek",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Pro League: Al-Ittihad FC vs Al Taawon",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Liga Alef: Beitar Nahariya vs Maccabi Nujeidat Ahmed",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
       "hora": "14:00",
       "pais": "INT",
       "deporte": "Fútbol",
       "evento": "Premier League: Nouakchott Academie vs AC Douane",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "14:15",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Ligi kuu Bara: JKT Tanzania vs Mashujaa",
       "canales": [
         "ESPN",
         "Disney+"
