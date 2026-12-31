@@ -7,12 +7,48 @@ from datetime import datetime, timedelta, timezone
 APIFOOTBALL_KEY = os.environ.get("APIFOOTBALL_KEY", "").strip()
 FOOTBALL_DATA_KEY = os.environ.get("FOOTBALL_DATA_KEY", "").strip()
 
-PALABRAS_EXCLUIDAS = [
+LIGAS_RELEVANTES = [
+    "liga profesional",
+    "copa de la liga",
+    "primera nacional",
+    "copa argentina",
+    "copa libertadores",
+    "copa sudamericana",
+    "recopa sudamericana",
+    "uefa champions league",
+    "uefa europa league",
+    "uefa conference league",
+    "premier league",
+    "fa cup",
+    "efl cup",
+    "la liga",
+    "copa del rey",
+    "serie a",
+    "coppa italia",
+    "bundesliga",
+    "dfb pokal",
+    "ligue 1",
+    "coupe de france",
+    "brasileirao",
+    "copa do brasil",
+    "major league soccer",
+    "world cup",
+    "copa america",
+]
+
+PALABRAS_EXCLUIDAS_EXTRA = [
     "u17", "u18", "u19", "u20", "u21", "u23", "sub-20", "women", "femenino",
     "reserve", "youth", "amateur", "friendly", "amistoso",
-    "league two", "national league", "serie c", "serie d",
-    "tercera", "regional", "oberliga", "non league",
+    "primera c", "primera d", "promocional", "regional", "segunda",
 ]
+
+
+def es_partido_relevante(pais: str, liga: str, local: str, visitante: str) -> bool:
+    texto = f"{pais} {liga} {local} {visitante}".lower()
+    if any(w in texto for w in PALABRAS_EXCLUIDAS_EXTRA):
+        return False
+    liga_l = (liga or "").lower()
+    return any(l in liga_l for l in LIGAS_RELEVANTES)
 
 REGLAS_CANALES = {
     "liga profesional": ["TNT Sports", "ESPN Premium"],
