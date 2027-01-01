@@ -1,12 +1,102 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "fuente": "api_football",
   "eventos": [
     {
-      "hora": "08:00",
+      "hora": "04:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Damascus Al-Ahli vs Hottin",
+      "evento": "Premier League: North District vs Eastern",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "05:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Arambagh vs PWD Sports Club",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "05:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Bangladesh Police vs Bashundhara Kings",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "05:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Fakirerpool vs Chattogram",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "05:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Mohammedan Dhaka vs Brothers Union",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Al Nawaeir vs Qamishli",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Tishreen vs Al Wahda",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Foutoua vs Al Taliya",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Homs Al Fidaa vs Al Karama",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Horriya vs Jaish",
       "canales": [
         "ESPN",
         "Disney+"
@@ -16,7 +106,7 @@
       "hora": "09:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Cardiff MET vs Barry Town",
+      "evento": "Premier League: Mekelakeya vs Adama Kenema",
       "canales": [
         "ESPN",
         "Disney+"
@@ -26,17 +116,7 @@
       "hora": "09:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Airbus UK vs GAP Connah S Quay FC",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:30",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: The New Saints vs Holywell",
+      "evento": "Premier League: Al Batnan vs Al-Sharara",
       "canales": [
         "ESPN",
         "Disney+"
@@ -46,7 +126,7 @@
       "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al Sadaqa vs Al Jadida",
+      "evento": "Premier League: Halaba Ketema vs Awassa Kenema",
       "canales": [
         "ESPN",
         "Disney+"
@@ -56,17 +136,7 @@
       "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Sudani Premier League: Al Nasr Omdurman vs Kober",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "10:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Sudani Premier League: Hay Al Wadi vs Al Ahli Khartoum",
+      "evento": "Premier League: Al-Akhdar vs Al Ta'awon",
       "canales": [
         "ESPN",
         "Disney+"
@@ -76,7 +146,7 @@
       "hora": "10:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Khaleej Sart vs Al-Tahaddi",
+      "evento": "Premier League: Al-Ittihad vs Al Watan",
       "canales": [
         "ESPN",
         "Disney+"
@@ -86,37 +156,27 @@
       "hora": "11:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Ammanford AFC vs Trefelin",
+      "evento": "Premier League: Briton Ferry vs Haverfordwest County AFC",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "12:30",
+      "hora": "11:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al Shomooa SC vs Assabah SC",
+      "evento": "Premier League: Flint Town United vs Llandudno",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "13:00",
+      "hora": "11:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Ligue 1: CS Constantine vs MC Alger",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "13:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Al Hilal vs Al Ahli Benghazi",
+      "evento": "Premier League: Penybont vs Cambrian & Clydach",
       "canales": [
         "ESPN",
         "Disney+"
@@ -126,57 +186,47 @@
       "hora": "13:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: N'Zidane vs Kédia",
+      "evento": "Premier League: Al-Nasr vs Darnes",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "14:00",
+      "hora": "13:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Nouakchott Academie vs AC Douane",
+      "evento": "Premier League: Pompiers vs Kaédi",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "16:50",
+      "hora": "13:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Gendrim vs SNIM",
+      "evento": "Premier League: Al Malaab El Libby vs Al Bashaer Club",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "17:00",
+      "hora": "14:15",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Cavalier vs Mount Pleasant Academy",
+      "evento": "Premier League: Colwyn Bay vs Caernarfon Town",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "17:00",
+      "hora": "14:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Portmore United vs Arnett Gardens",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "17:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Racing United vs Molynes United",
+      "evento": "Premier League: Nouakchott King's vs Tevragh-Zeïne",
       "canales": [
         "ESPN",
         "Disney+"
@@ -184,9 +234,9 @@
     },
     {
       "hora": "17:00",
-      "pais": "INT",
+      "pais": "GB",
       "deporte": "Fútbol",
-      "evento": "Premier League: Tivoli Gardens vs Tru-Juice",
+      "evento": "Premier League: Leeds vs Everton",
       "canales": [
         "ESPN",
         "Disney+"
