@@ -1,12 +1,12 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "fuente": "api_football",
   "eventos": [
     {
       "hora": "04:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: North District vs Eastern",
+      "evento": "Premier League: Eastern District vs Warriors",
       "canales": [
         "ESPN",
         "Disney+"
@@ -16,7 +16,7 @@
       "hora": "05:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Arambagh vs PWD Sports Club",
+      "evento": "Premier League: Abahani vs Fortis",
       "canales": [
         "ESPN",
         "Disney+"
@@ -26,77 +26,47 @@
       "hora": "05:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Bangladesh Police vs Bashundhara Kings",
+      "evento": "Premier League: Dhaka Wanderers vs Rahmatgonj MFS",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "05:30",
+      "hora": "07:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Fakirerpool vs Chattogram",
+      "evento": "Premier League: Kowloon City vs Shatin",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "05:30",
+      "hora": "08:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Mohammedan Dhaka vs Brothers Union",
+      "evento": "Premier League: Shorta vs Al Ittihad",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "09:00",
-      "pais": "INT",
+      "hora": "08:30",
+      "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al Nawaeir vs Qamishli",
+      "evento": "Serie A: Cagliari vs Genoa",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "09:00",
-      "pais": "INT",
+      "hora": "09:30",
+      "pais": "GB",
       "deporte": "Fútbol",
-      "evento": "Premier League: Tishreen vs Al Wahda",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Foutoua vs Al Taliya",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Homs Al Fidaa vs Al Karama",
-      "canales": [
-        "ESPN",
-        "Disney+"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "pais": "INT",
-      "deporte": "Fútbol",
-      "evento": "Premier League: Horriya vs Jaish",
+      "evento": "Premier League: Brighton vs Manchester United",
       "canales": [
         "ESPN",
         "Disney+"
@@ -106,17 +76,28 @@
       "hora": "09:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Mekelakeya vs Adama Kenema",
+      "evento": "Premier League: Ethiopia Nigd Bank vs Sheger Ketema",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "09:30",
+      "hora": "10:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Rayo Vallecano vs Atletico Madrid",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al Batnan vs Al-Sharara",
+      "evento": "Ligue 1: AS Marsa vs Stade Tunisien",
       "canales": [
         "ESPN",
         "Disney+"
@@ -126,7 +107,7 @@
       "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Halaba Ketema vs Awassa Kenema",
+      "evento": "Ligue 1: ES Tunis vs CA Bizertin",
       "canales": [
         "ESPN",
         "Disney+"
@@ -136,7 +117,87 @@
       "hora": "10:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al-Akhdar vs Al Ta'awon",
+      "evento": "Ligue 1: ES Metlaoui vs Progrès Sakiet Eddaïer",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Olympique Béja vs Club Africain",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: US Biskra vs Olympique Akbou",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: MB Rouisset vs MC Oran",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: KCCA vs UPDF",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Fasil Ketema vs Mebrat Hayl",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Welayta Dicha vs Sidama Bunna",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Welwalo Adigrat Uni vs Ethiopia Bunna",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "10:00",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Kitara vs URA",
       "canales": [
         "ESPN",
         "Disney+"
@@ -146,37 +207,108 @@
       "hora": "10:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al-Ittihad vs Al Watan",
+      "evento": "Premier League: Al-Madina vs Asswehly",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "11:30",
-      "pais": "INT",
+      "hora": "11:00",
+      "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Briton Ferry vs Haverfordwest County AFC",
+      "evento": "Serie A: Fiorentina vs Lazio",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "11:30",
-      "pais": "INT",
+      "hora": "11:00",
+      "pais": "IT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Flint Town United vs Llandudno",
+      "evento": "Serie A: Torino vs Venezia",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "11:30",
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Arsenal vs Ipswich",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Brentford vs Crystal Palace",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Liverpool vs Coventry",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Nottingham Forest vs Fulham",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:00",
+      "pais": "GB",
+      "deporte": "Fútbol",
+      "evento": "Premier League: Sunderland vs Hull City",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:15",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Levante vs Valencia",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "12:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Penybont vs Cambrian & Clydach",
+      "evento": "Ligue 1: Mouna vs ISCA",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Stade Brestois 29 vs Marseille",
       "canales": [
         "ESPN",
         "Disney+"
@@ -186,7 +318,7 @@
       "hora": "13:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al-Nasr vs Darnes",
+      "evento": "Premier League: Military Union SC vs Al Afriqi Derna SC",
       "canales": [
         "ESPN",
         "Disney+"
@@ -196,7 +328,7 @@
       "hora": "13:00",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Pompiers vs Kaédi",
+      "evento": "Ligue 1: Génération Foot vs Gorée",
       "canales": [
         "ESPN",
         "Disney+"
@@ -206,17 +338,57 @@
       "hora": "13:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Al Malaab El Libby vs Al Bashaer Club",
+      "evento": "Premier League: Al-Magd vs Alittihad Misurata",
       "canales": [
         "ESPN",
         "Disney+"
       ]
     },
     {
-      "hora": "14:15",
+      "hora": "13:30",
       "pais": "INT",
       "deporte": "Fútbol",
-      "evento": "Premier League: Colwyn Bay vs Caernarfon Town",
+      "evento": "Ligue 1: DSC vs Stade de Mbour",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Essamaye vs Jaraaf",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Pikine vs Diambars",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "13:30",
+      "pais": "INT",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Teungueth vs Casa Sport",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:00",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: AS Roma vs Frosinone",
       "canales": [
         "ESPN",
         "Disney+"
@@ -224,9 +396,30 @@
     },
     {
       "hora": "14:30",
-      "pais": "INT",
+      "pais": "GB",
       "deporte": "Fútbol",
-      "evento": "Premier League: Nouakchott King's vs Tevragh-Zeïne",
+      "evento": "Premier League: Bournemouth vs Aston Villa",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Real Sociedad vs Osasuna",
+      "canales": [
+        "DSports",
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "16:45",
+      "pais": "IT",
+      "deporte": "Fútbol",
+      "evento": "Serie A: Monza vs AC Milan",
       "canales": [
         "ESPN",
         "Disney+"
@@ -234,10 +427,51 @@
     },
     {
       "hora": "17:00",
-      "pais": "GB",
+      "pais": "FR",
       "deporte": "Fútbol",
-      "evento": "Premier League: Leeds vs Everton",
+      "evento": "Ligue 1: Lorient vs Auxerre",
       "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Monaco vs Nice",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Toulouse vs Angers",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "FR",
+      "deporte": "Fútbol",
+      "evento": "Ligue 1: Estac Troyes vs Rennes",
+      "canales": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "hora": "17:00",
+      "pais": "ES",
+      "deporte": "Fútbol",
+      "evento": "La Liga: Espanyol vs Barcelona",
+      "canales": [
+        "DSports",
         "ESPN",
         "Disney+"
       ]
